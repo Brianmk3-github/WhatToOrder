@@ -1,0 +1,71 @@
+item,description,category
+Miso Soup,traditional Japanese soup,starters
+Edamame,"boiled soybeans, salt",starters
+Seafood Cheese Roll,"crab, cream cheese, and cucumber spring roll, sweet chili sauce",starters
+Sweet & Spicy Korean Chicken Wings,Asian coleslaw,starters
+Tempura Fried Cheese Curds,"scallion, jalapeno, Asian chili sauce",starters
+Crispy Tofu,Flash fried tofu with savory green plum sauce and mild garlic crunch,starters
+Pork Dumplings,pan-fried pork & chive,dumplings
+Vegetable Dumplings,deep fried vegetable & tofu,dumplings
+Vegetable Tempura,tempura fried vegetables,tempura
+Shrimp Tempura,tempura fried shrimp,tempura
+House Salad,"greens, tomato, cucumber, Fuji apple-ginger dressing",salads
+Walnut Salad,"greens, goat cheese, blueberries, Fuji apples, walnuts, sweet onion & apple vinaigrette",salads
+Seaweed Salad,,salads
+Sweet & Spicy Fuji Apple Cucumber Kimchee,,salads
+Zabuton Steak,"shiitake mushrooms, onions, baby bok choy, fingerling potatoes, carrots, red wine-balsamic reduction",entrees
+Dol Sot Bi Bim Bob,"marinated carrots, zucchini, spinach, mushrooms, soybean sprouts, radish, white rice, fried egg, gochujang sauce; tofu, pork belly, shrimp, beef, or salmon belly",entrees
+Galbi,"Soy-marinated short ribs, lettuce wraps, steamed rice",entrees
+Steelhead Salmon,"shiitake mushrooms, onions, zucchini, asparagus, fingerling potatoes, turmeric-mustard sauce",entrees
+Japanese Seafood Noodle Bowl,"shrimp, fish cake, manilla clams, PEI mussels, shimeji mushrooms, spinach, onions, udon noodles, broth, onion-ginger oil",entrees
+Akita Curry,"Mixed vegetables tossed in wok with Japanese Akita curry powder and udon noodles; tofu, chicken, shrimp, or beef",entrees
+Ramen,"fish cake, shimeji mushrooms, spinach, onions, ramen noodles, broth, onion-ginger oil, egg; tofu, pork belly, or shrimp",entrees
+Bul Go Kee,"soy-marinated strip steak, lettuce wraps, steamed rice",entrees
+Stir Fry,"mixed vegetables tossed in wok with choice of udon noodles or rice; tofu, chicken, shrimp, or beef",entrees
+Panang Curry,"coconut milk curry, mixed vegetables, cashews, rice; tofu, chicken, or shrimp",entrees
+Ebi,cooked shrimp,nigiri
+Maguro,Yellowfin tuna,nigiri
+Unagi,baked freshwater eel,nigiri
+Hirame,Flounder,nigiri
+Tobiko,flying fish roe,nigiri
+Tamago,Japanese omelet,nigiri
+Masago,smelt roe,nigiri
+Nigiri Sampler,"Yellowtail, salmon, tuna, yuzu sea bream",nigiri
+Sake,salmon,nigiri
+Hamachi,yellowtail,nigiri
+Madai,Japanese Red Sea Bream,nigiri
+Flaming Phoenix,"tempura shrimp, mango, butterfly shrimp, spicy mayo, unagi sauce, furikake",rolls
+Hamachi Fire,"asparagus, black mushroom, tempura leek, seared yellowtail, jalapeno, togarashi, Asian chili sauce, spicy",rolls
+Chicago,"tempura crab, jalapeño, cream cheese, seared tuna & salmon, Asian chili sauce, unagi sauce, furikake, spicy",rolls
+Torched Salmon,"seared salmon, avocado, black mushroom, cucumber, micro greens, citrus soy",rolls
+Solomon,"tempura shrimp, unagi, salmon, avocado, masago, sesame-chili oil, unagi sauce",rolls
+Big Roll,"crab, tamago, avocado, cream cheese, spicy mayo, unagi sauce (tempura fried)",rolls
+Red Dragon,"spicy yellowtail, salmon, tuna, unagi, cucumber, avocado, unagi sauce, Asian chili sauce, spicy",rolls
+Fusion Maki,"crab, spicy tuna, avocado, spicy mayo, unagi sauce (tempura fried)",rolls
+Tiger Roll,"tempura shrimp, crab, mango, tamago, toasted coconut, cashews, mango sauce, unagi sauce",rolls
+Fuji Snow,"white tuna, avocado, cucumber, asparagus, microgreens, citrus soy, lemon zest",rolls
+Crunch,"spicy tuna, cucumber masago, cashews, tempura crunch, spicy mustard, Asian chili sauce, spicy",rolls
+Coconut Shrimp & Mango,"tempura shrimp, mango, toasted coconut, mango sauce, unagi sauce",rolls
+Hot Mama,"spicy yellowtail, salmon, spicy tuna, asparagus, spicy crab, spicy",rolls
+Firecracker,"spicy crab, cucumber, spicy tuna, jalapeno, Asian chili sauce, spicy",rolls
+Artic Salmon & Krab Roll,"krab, avocado, cucumber, torched arctic salmon, shredded krab",rolls
+Rainbow,"california roll, tuna, salmon, white tuna, yellowtail, avocado",rolls
+Unagi Roll,"baked freshwater eel, cucumber, unagi sauce",rolls
+Dragon,"unagi, cucumber, avocado, tobiko, unagi sauce",rolls
+Volcano,"crab, cucumber, avocado, baked shrimp, chives",rolls
+California,"crab, avocado, cucumber",rolls
+Creamy Fried Shrimp,"tempura shrimp, avocado, cream cheese, unagi sauce",rolls
+Philadelphia,"salmon, cream cheese, avocado, unagi sauce",rolls
+Mild Tuna Roll,,rolls
+Spicy Tuna Roll,spicy,rolls
+Salmon Roll,mild or spicy,rolls
+Yellowtail Roll,mild or spicy,rolls
+Yasai Roll,"cucumber, carrot, pickled radish, black mushroom, avocado, shredded radish",rolls
+Futo Maki,"tamago, cucumber, carrot, pickled radish, black mushroom",rolls
+Vegetarian Roll,"soy wrap or nori, choice of vegetables",rolls
+Sushi Combo A,chef’s selection of 7 pieces of nigiri + california roll,sushi
+Sushi Combo B,chef’s selection of 10 pieces of nigiri + california roll,sushi
+Small Sashimi,chef’s selection of assorted sashimi,sashimi
+Large Sashimi,chef’s selection of assorted sashimi,sashimi
+Hwe Dup Bop,"Korean style assorted sashimi, rice, mixed greens, sesame, sweet & spicy sauce",sushi bowls
+Chirashi,"Japanese style assorted sashimi, rice",sushi bowls

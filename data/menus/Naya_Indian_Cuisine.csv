@@ -1,0 +1,83 @@
+item,description,category
+Jeera Papad,2pc serving.,appetizers
+Veg Samosa,2pc - Fried pastry with savory filling of potato and peas.,appetizers
+Veg Pakora,"Mix vegetable battered in chickpeas flour, spices, and deep fried.",appetizers
+Aloo Tikki,2pc - Mashed potatoes with herbs and spices deep fried.,appetizers
+Samosa Chaat,"Chickpeas served with samosa garnished with yogurt, onion and chutney.",appetizers
+Aloo Tikki Chaat,"Chickpeas served with aloo tikki garnished with yogurt, onion and chutney.",appetizers
+Paneer Pakora,"Indian cheese battered in chickpeas flour, spices and deep fried.",appetizers
+Chili Paneer,Paneer sautéed with green bell peppers.,appetizers
+Amritsari Fish Pakora,Lightly battered fish fry in Indian spices.,appetizers
+Chili Chicken,"Spicy chicken cooked in sweet & sour sauce, with onions & bell peppers.",appetizers
+Chicken Tandoori,"Chicken marinated in yogurt and mild spices, roasted in clay oven.",appetizers
+Chicken Tikka,"Boneless Chicken marinated in spices, roasted in clay oven.",appetizers
+Chicken Seekh Kabab,Minced chicken seasoned with spices and herbs.,appetizers
+Reshmi Chicken Kabab,"Boneless chicken marinated in mixture of yogurt, nuts and spices.",appetizers
+Dahi Kebab,"Kababs made Indian curd, gram flour, paneer, spices and herbs.",appetizers
+Hara Bara Kebab,"Fresh spinach leaves, green peas and potatoes.",appetizers
+Amritsari Tawa Fish,"Tawa style fish fry in Indian herbs served with onions, and bell peppers.",appetizers
+Daal Makhani,Lentils cooked to a thick soup with herbs and spices.(black lentil),vegetarian entrees
+Daal Tadka,Lentils cooked to a thick soup with herbs and spices. (vellow lentil); vegan and gluten free dish,vegetarian entrees
+Aloo Gobi,Cauliflower cooked in spices with potatoes.; vegan and gluten free dish,vegetarian entrees
+Kadhi Pakora,Onion fritters dunked in a spiced yogurt sauce.,vegetarian entrees
+Bengan Bhartha,"Eggplant roasted to a delightful pulp, seasoned with gentle herbs and spices.",vegetarian entrees
+Malai Kofta,Fresh grated vegetable battered in chickpeas flour and deep fried. Served in tomato and onion sauce.,vegetarian entrees
+Malai Mushroom,"Fresh mushroom served in tomato, onion, and creamy sauce.",vegetarian entrees
+Paneer Bhurji,Crumbled paneer is cooked with some spices into a savory dish.,vegetarian entrees
+Shahi Paneer,Indian cheese cooked with special spices in a creamy sauce.,vegetarian entrees
+Paneer Tikka Masala,"Indian cheese simmered in rich, creamy tomato base spiced sauce.",vegetarian entrees
+Palak Paneer,Paneer in cooked spinach gravy.,vegetarian entrees
+Chana Masala,"Garbanzo beans cooked in onion, tomato, ginger and garlic with mild spices.",vegetarian entrees
+Bharwa Karela,"4 pc stuffed bittermelon, caramelized sweet onions, and aromatic spices.; vegan and gluten free dish",vegetarian entrees
+Bharwa Bengan,Eggplant stuffed with a spice mix and sautéed with potatoes.; vegan and gluten free dish,vegetarian entrees
+Bhindi Masala,"Fresh okra cooked in onion, tomato, and ginger with spices.; vegan and gluten free dish",vegetarian entrees
+Fish Curry,"Fish cooked, tomatoes, onions, and special spices.",seafood entrees
+Fish Tikka Masala,Fish cooked in tomato & creamy sauce.,seafood entrees
+Shrimp Curry,"Shrimp cooked, tomatoes, onions, and special spices.",seafood entrees
+Shrimp Tikka Masala,Shrimp cooked in tomato & creamy sauce.,seafood entrees
+Shrimp Vindaloo,"Shrimp cooked in onion, tomato, potatoes, and special spices.",seafood entrees
+Butter Chicken,Tandoori chicken cooked special tomato and creamy sauce.,chicken entrees
+Chicken Curry,"Boneless chicken cooked with onion, tomato, and special spices.",chicken entrees
+Chicken Tikka Masala,Boneless white chicken meat cooked in tomato & creamy sauce.,chicken entrees
+Chicken Saag,Boneless chicken cooked in spinach gravy.,chicken entrees
+Chicken Korma,Boneless chicken cooked in creamy sauce with cashews and raisins.,chicken entrees
+Chicken Coconut Korma,Boneless chicken cooked in coconut creamy sauce with cashews and raisins.,chicken entrees
+Naya Special Chicken Vindaloo,"Boneless chicken cooked in onion, tomato, potatoes and special spice.",chicken entrees
+Goat Curry,"Bone in baby goat meat cooked, tomatoes, onions, and special spices.",meat entrees
+Lamb Tikka Masala,Boneless lamb meat cooked in tomato & creamy sauce.,meat entrees
+Lamb Saag,Boneless lamb cooked in spinach gravy.,meat entrees
+Naya Special Rogan Josh,"Boneless lamb marinated with yogurt cooked in onion, tomato and special spices.",meat entrees
+Lamb Korma,Boneless lamb cooked in creamy sauce with cashew and rasins.,meat entrees
+Lamb Curry,"Lamb cooked in tomatoes, onions, and special spices.",meat entrees
+Green Salad,"Mixture of onion, tomato, cucumber and carrots.",sides
+Jeera Rice,Basmati rice cooked with cumin seeds.,sides
+Plain Dahi,Full-fat yogurt.,sides
+Mix Raita,"Full-fat yogurt, spices, and some vegetables.",sides
+Boondi Raita,"Made with yogurt, boondi, and spices.",sides
+Tandoori Roti,Traditional wheat flour bread cooked in a clay oven.,breads
+Plain Naan,All purpose bread cooked in clay oven.,breads
+Garlic Chilli Naan,"Naan bread topped with a touch of garlic, stuffed with chili.",breads
+Garlic Naan,Naan bread topped with a touch of garlic.,breads
+Onion Kulcha,Naan bread stuffed with onion.,breads
+Keema Naan,Naan stuffed with minced meat.,breads
+Paneer Naan,Naan filled with paneer (Indian Cheese),breads
+Naya Special Naan,Naan bread filled with cheese onion potato and chili.,breads
+Chicken Chili Naan,Naan stuffed with chicken and chili.,breads
+Cheese Chicken Naan,Naan stuffed with chicken and cheese.,breads
+Vegetable Biryani,"Mixed vegetable cooked in basmati rice with nuts, herbs, and spices.",biryani
+Chicken Biryani,"Chicken cooked in basmati rice with nuts, herbs, and spices.",biryani
+Lamb Biryani,"Lamb cooked in basmati rice with nuts, herbs, and spices.",biryani
+Goat Biryani,"Goat cooked in basmati rice with nuts, herbs, and spices.",biryani
+Gulab Jamun,2 pc juicy balls made with Indian cheese and flour in sweet syrup.,desserts
+Kheer,Delicious rice pudding Indian style.,desserts
+Rasmalai,2 pc -soft cheese patties flavored in Indian taste milk and serve chilled.,desserts
+Bottled Water,,drinks
+Indian Hot Coffee,,drinks
+Sodas,,drinks
+Mango Lassi,Yogurt Drink blended with mango.,drinks
+Strawberry Lassi,Yogurt Drink blended with strawberry.,drinks
+Mango Shake,Mango blended with milk.,drinks
+Banana Shake,Banana blended with milk.,drinks
+Masala Chai Tea,,drinks
+Indian Cold Coffee,,drinks
+Lassi,Yogurt Drink blended with either sugar or salt.,drinks

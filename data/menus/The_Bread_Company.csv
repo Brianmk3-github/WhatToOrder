@@ -1,0 +1,65 @@
+item,description,category
+Züpfe,,bread
+French Bread,,bread
+Swiss Bread,,bread
+Rye Bread,,bread
+Baguette,,bread
+Batard,,bread
+Whole Wheat Bread,,bread
+Half Breakfast Sandwich,"1/2 size, scrambled egg, dijonnaise sauce & Swiss cheese on grilled bread with one topping: sausage, bacon, ham, spinach, mushroom, or tomato",breakfast
+Full Breakfast Sandwich,"egg, dijonnaise, cheese on toasted bread with one topping: sausage, bacon, ham, spinach, mushroom, or tomato",breakfast
+Cold Ham Sandwich,"#1, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Cold Turkey Sandwich,"#2, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Cold Salami Sandwich,"#3, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Cold Roast Beef Sandwich,"#4, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Submarine Sandwich,"#5, ham, turkey, salami, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Tuna Salad Sandwich,"#6, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Prosciutto Sandwich,"#7, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Swiss Cheese Sandwich,"#8, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Egg Salad Sandwich,"#9, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Hummus Sandwich,"#10, cold sandwich served with mayo, mustard, lettuce, tomatoes, onions, and pickles",cold sandwiches
+Grilled Salami Sandwich,"#11, blue cheese & dijon aioli, pepperoncini peppers, tomatoes, onions & pickles",grilled sandwiches
+Grilled Gruyere Cheese Sandwich,"#12, with tomato or olive tapenade",grilled sandwiches
+Grilled Turkey Sandwich,"#13, pesto, Gruyere cheese, tomato & onion",grilled sandwiches
+Grilled Portobello Sandwich,"#14, brie cheese & raspberry aioli",grilled sandwiches
+Grilled Hawaiian Sandwich,"#15, ham, pineapple, Gruyere cheese & dijonnaise sauce",grilled sandwiches
+Grilled Veggie Sandwich,"#16, pesto, roasted bell peppers, mixed greens, tomato, red onion & goat cheese",grilled sandwiches
+Grilled Pear Sandwich,"#17, Gruyere cheese, walnuts, & caramelized onions",grilled sandwiches
+Grilled Roast Beef Sandwich,"#18, Gruyere cheese, caramelized onions & dijonnaise sauce",grilled sandwiches
+Grilled Chicken Sandwich,"#19, brie cheese, tomatoes, onions, pickles and bacon-chipotle-garlic aioli",grilled sandwiches
+Grilled Cheesesteak Sandwich,"#20, Gruyere cheese, Cheez Whiz cheddar cheese, pepperoncini peppers, roasted bell peppers, onions",grilled sandwiches
+Mixed Field Greens Salad,"raspberry vinaigrette, pear, walnuts & blue Stilton",salads
+House Salad,"balsamic vinaigrette, red onion, tomatoes & hard boiled egg",salads
+Lemon Garlic Greens Salad,"tomatoes, red onion, capers & lemon-garlic vinaigrette",salads
+Strawberry Salad,"raspberry vinaigrette, strawberries & walnuts",salads
+House Onion Soup,,soups
+Baked French Onion Soup,,soups
+Daily Soup,rotating homemade soups made daily,soups
+Fried Goat Cheese Croquettes,"with strawberry, honey & house bread",small plates
+Baked Goat Cheese,in tomato basil marinara sauce served with toasted baguette & Tuscan basil sauce,small plates
+Hummus Plate,with vegetables & house bread,small plates
+Crabcake Salad,"with lemon-garlic vinaigrette, grape tomato & lemon wedge",small plates
+Fondue Vite,cheese fondue: classic or tomato-basil or caramelized-onion,small plates
+Raclette Vite,"with balsamic roasted potatoes, house bread & gherkin",small plates
+Goat Cheese Bruschetta,with olive-garlic tapenade & basil,bruschetta
+Artichoke Bruschetta,"with Roma tomato, Gruyere & mozzarella cheeses & basil",bruschetta
+Chipotle Chicken Bruschetta,"with garlic-chipotle-bacon aioli, pickle, Gruyere & mozzarella cheeses",bruschetta
+Steak Stilton Bruschetta,"with caramelized onions, balsamic reduction, blue cheese & Dijon aioli",bruschetta
+Traditional Cheese Pizza,"tomato-basil sauce, mozzarella & Gruyere cheeses",pizza
+Traditional Pepperoni Pizza,"tomato-basil sauce, mozzarella & Gruyere cheeses",pizza
+Roma Tomato Pizza,"pesto base, mozzarella & Gruyere cheeses",pizza
+Roasted Garlic Pizza,"roasted garlic puree base, tomato-basil sauce, mozzarella & Gruyere cheeses",pizza
+Portobello Mushroom Pizza,"tomato-basil sauce, artichokes, roasted bell peppers, mozzarella & Gruyere cheeses",pizza
+Vegan Vegetable Pizza,"tomato-basil sauce, balsamic roasted potatoes, caramelized onions & roasted bell peppers",pizza
+Bianca Pizza,"béchamel sauce, Portobello mushroom, spinach, caramelized onion, mozzarella & Gruyere cheeses",pizza
+Hawaiian Pizza,"tomato-basil sauce, ham, pineapple, mozzarella & Gruyere cheeses",pizza
+Pancetta Pizza,"tomato-basil sauce, onions, button mushrooms, artichokes, mozzarella & Gruyere cheeses",pizza
+Prosciutto Pizza,"tomato-basil sauce, sliced red potatoes, rosemary, mozzarella, Raclette & Gruyere cheeses",pizza
+Italian Sausage Pizza,"tomato-basil sauce, roasted bell pepper, caramelized onion, button mushroom, goat cheese, mozzarella & Gruyere cheeses",pizza
+Pear Pizza,"prosciutto, walnuts, blue Stilton, mozzarella & Gruyere cheeses",pizza
+Bolognese,"Italian sausage, tomatoes, onions, garlic, spices & herbs, tomato-basil sauce, heavy cream & Parmesan",pasta
+Asparagus Pasta,"tomatoes, onions, white wine cream sauce & goat cheese",pasta
+Roma Tomato Pasta,"sun-dried tomatoes, onions, garlic, tomato-basil sauce & Parmesan",pasta
+Pesto Chicken Pasta,"sun-dried tomatoes, onions, garlic, pesto cream sauce & goat cheese",pasta
+Chocolate Fondue,"melted bittersweet chocolate with strawberries, pear, apple and pastries",desserts
+Gelato & Pastries,assorted gelato & pastries,desserts

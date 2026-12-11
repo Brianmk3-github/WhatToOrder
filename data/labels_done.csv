@@ -1,0 +1,764 @@
+﻿restaurant,sid,sentence,mention,sentiment,item
+Fiesta_Cafe,0,This place is great!,,,
+Fiesta_Cafe,1,"Get the Alex tacos, I don’t even like pork but these were worth at least $80, so so good!",Alex tacos,pos,tacos
+Fiesta_Cafe,2,The fried ice cream was also maybe the best dessert I’ve ever had!,fried ice cream,pos,Fried Ice Cream
+Fiesta_Cafe,3,"The vibe is also amazing, THE place to be!",,,
+Fiesta_Cafe,4,Took my girlfriend and I for dinner.,,,
+Fiesta_Cafe,5,"She ended up getting the milanesa torta and I got a burrito of chipotle flank steak, a chicken milanesa taco, a side of rice, and side of charro beans.",milanesa torta,neu,other
+Fiesta_Cafe,5,"She ended up getting the milanesa torta and I got a burrito of chipotle flank steak, a chicken milanesa taco, a side of rice, and side of charro beans.",burrito,neu,Burrito
+Fiesta_Cafe,5,"She ended up getting the milanesa torta and I got a burrito of chipotle flank steak, a chicken milanesa taco, a side of rice, and side of charro beans.",chicken milanesa taco,neu,tacos
+Fiesta_Cafe,5,"She ended up getting the milanesa torta and I got a burrito of chipotle flank steak, a chicken milanesa taco, a side of rice, and side of charro beans.",rice,neu,Mexican Rice
+Fiesta_Cafe,5,"She ended up getting the milanesa torta and I got a burrito of chipotle flank steak, a chicken milanesa taco, a side of rice, and side of charro beans.",charro beans,neu,Cowboy Beans
+Fiesta_Cafe,6,"Overall, I would rate the taste/flavor a poor 4/10.",,,
+Fiesta_Cafe,7,The charro beans were the best thing there scoring a surprising 8/10.,charro beans,pos,Cowboy Beans
+Fiesta_Cafe,8,The burrito was overly filled with beans and honestly tasted like Taco Bell filling.,burrito,neg,Burrito
+Fiesta_Cafe,9,Put some rice in the burrito to give it texture instead of just meat and beans.,burrito,neg,Burrito
+Fiesta_Cafe,10,The rice tasted as if it was 2-3 days old and was barely consumable.,rice,neg,Mexican Rice
+Fiesta_Cafe,11,The taco was 4/10 being overly mid and tasted bland.,taco,neg,tacos
+Fiesta_Cafe,12,I would recommend salting the chicken after frying while letting it rest on a rack.,chicken,neg,tacos
+Fiesta_Cafe,13,Some pepper wouldn’t hurt either.,,,
+Fiesta_Cafe,14,Overall freshness was a 2/10.,,,
+Fiesta_Cafe,15,"The plates came out extremely hot yet the food itself was cold, thus was microwaved or prepared and not cooked freshly.",,,
+Fiesta_Cafe,16,"Worst of it all, my girlfriend’s stomach was extremely upset later on in the night.",,,
+Fiesta_Cafe,17,I took a bite and it tasted old and had a funky flavor.,,,
+Fiesta_Cafe,18,A McChicken tastes better than that.,,,
+Fiesta_Cafe,19,She could only take two bites after losing her appetite.,,,
+Fiesta_Cafe,20,We sent the food back and they STILL charged us.,,,
+Fiesta_Cafe,21,I’m not familiar with restaurant etiquette/policy but a refund would have been nice.,,,
+Fiesta_Cafe,22,Worst Mexican food I’ve had on campus.,,,
+Fiesta_Cafe,23,I hope Fiesta Cafe takes this constructive criticism and sees it as an opportunity to improve their freshness of food.,,,
+Fiesta_Cafe,24,I recommend El Progreso Latino.,,,
+Fiesta_Cafe,25,It’s a Mexican supermarket with a taqueria.,,,
+Fiesta_Cafe,26,"They have amazing tacos, I definitely recommend the lengua and tripe tacos.",,,
+Fiesta_Cafe,27,Been coming here 20+ years anytime I visit Champaign.,,,
+Fiesta_Cafe,28,I LOVE it.,,,
+Fiesta_Cafe,29,"Good service, GREAT food.",,,
+Fiesta_Cafe,30,Try the Alex tacos!,Alex tacos,pos,tacos
+Fiesta_Cafe,31,"Today was our first time visiting Fiesta Cafe,we drive by this place nearly everyday near my wifes work place.",,,
+Fiesta_Cafe,32,"Today we decided to try it ,wow it was gooooddd.",,,
+Fiesta_Cafe,33,"Enjoyed the steak, chicken Fajitas.",steak,pos,Steak Fajitas
+Fiesta_Cafe,33,"Enjoyed the steak, chicken Fajitas.",chicken Fajitas,pos,Chicken Fajitas
+Fiesta_Cafe,34,"My wife had Chicken in Verde sauce ,all was good and now days it is hard to find authentic Hispanic food.",Chicken in Verde sauce,pos,Pollo con Salsa Verde
+Fiesta_Cafe,35,"Thanks for providing good food,atmosphere and making us feel important.",,,
+Fiesta_Cafe,36,Oh yeah the Pic on the wall with Jesus and disciples having food and fellowship confirmed for us we were in the right place.,,,
+Fiesta_Cafe,37,God bless you all.,,,
+Fiesta_Cafe,38,Marc,,,
+Fiesta_Cafe,39,"Look no further for a top-tier Mexican dining experience in town, as this restaurant truly stands out among the rest.",,,
+Fiesta_Cafe,40,"It goes above and beyond, offering bountiful servings that will leave you more than satisfied.",,,
+Fiesta_Cafe,41,The exceptional service provided by the staff elevates the experience even further.,,,
+Fiesta_Cafe,42,"Our waiter was not only friendly but also took the time to provide detailed descriptions of each dish, ensuring we made informed choices.",,,
+Fiesta_Cafe,43,"The fish taco and chimichanga were absolute standouts, showcasing incredible flavors that delighted our taste buds.",fish taco,pos,Fish Tacos
+Fiesta_Cafe,43,"The fish taco and chimichanga were absolute standouts, showcasing incredible flavors that delighted our taste buds.",chimichanga,pos,Chimichanga
+Fiesta_Cafe,44,The freshness of the ingredients and the skillful preparation truly shone through in every bite.,,,
+Fiesta_Cafe,45,"Overall, this Mexican restaurant deserves high praise for its outstanding quality, from the warm and attentive service to the remarkable flavors that define each dish.",,,
+Fiesta_Cafe,46,Make sure to visit and savor the culinary delights it has to offer!,,,
+Fiesta_Cafe,47,The food was great.,,,
+Fiesta_Cafe,48,It was exactly what you would expect.,,,
+Fiesta_Cafe,49,Tacos were delicious.,Tacos,pos,tacos
+Fiesta_Cafe,50,The service was fabulous.,,,
+Fiesta_Cafe,51,Will definitely go back when visiting my daughter at school.,,,
+Fiesta_Cafe,52,Top tier chips and salsa in the area and they also have the widest selection of taco sauce and hot sauce selection.,chips and salsa,pos,Chips & Sauce
+Fiesta_Cafe,53,"The food was only average, however.",,,
+Fiesta_Cafe,54,The Alex tacos were their special but I didn't feel that too much other than they had ground pork.,Alex tacos,neg,tacos
+Fiesta_Cafe,55,"The puerco en chipotle was labeled spicy but didn't have the kick, just like the heat level that you'd expect for a chipotle.",puerco en chipotle,neg,Puerco en Chipotle
+Fiesta_Cafe,56,The best flavor I had was actually from the mole sauce on the chicken tamale.,chicken tamale,pos,Hot Tamales
+Fiesta_Cafe,57,"This unassuming little restaurant serves some of the best Mexican food that I've ever had, starting with the complimentary chips and salsa!",chips and salsa,pos,Chips & Sauce
+Fiesta_Cafe,58,"The food is fresh, homemade, and perfectly seasoned.",,,
+Fiesta_Cafe,59,The cocktails are delicious.,cocktails,pos,other
+Fiesta_Cafe,60,"If you're a tequila aficionado, you'll appreciate the endless list of tequilas and mezcal to try.",tequilas,pos,other
+Fiesta_Cafe,61,"The service is quick, attentive, and friendly.",,,
+Fiesta_Cafe,62,If you're in the Champaign Urbana area.,,,
+Fiesta_Cafe,63,Definitely give this place try!,,,
+Fiesta_Cafe,64,Today was the first time I ordered from Fiesta Cafe.,,,
+Fiesta_Cafe,65,I heard from friends they had vegan tamales so I wanted to try.,vegan tamales,neu,Hot Tamales
+Fiesta_Cafe,66,I called ahead and place my order and they had it ready in 5 minutes.,,,
+Fiesta_Cafe,67,They ask you for your car make and model when you place the order.,,,
+Fiesta_Cafe,68,They have an offer of 3 tamales for 8.95 and they include chips and salsa!,tamales,pos,Hot Tamales
+Fiesta_Cafe,68,They have an offer of 3 tamales for 8.95 and they include chips and salsa!,chips and salsa,pos,Chips & Sauce
+Fiesta_Cafe,69,the tamales are deli!,tamales,pos,Hot Tamales
+Fiesta_Cafe,70,I was glad that the salsa wasn't spicy.,salsa,pos,Chips & Sauce
+Fiesta_Cafe,71,The person that took my order and the one that delivered it to me in my car were both super nice.,,,
+Fiesta_Cafe,72,Their parking lot is big enough to accommodate several cars.,,,
+Fiesta_Cafe,73,I'll definitely go back for more tamales or any other vegan item they have,tamales,pos,Hot Tamales
+Fiesta_Cafe,74,I was really disappointed with all the food.,,,
+Fiesta_Cafe,75,The queso con chorizo was just melted cheddar cheese with a weird texture.,queso con chorizo,neg,Chorizo con Queso
+Fiesta_Cafe,76,It also didn’t even have chorizo.,,,
+Fiesta_Cafe,77,The rice and carne asada did not have any flavor.,rice,neg,Mexican Rice
+Fiesta_Cafe,77,The rice and carne asada did not have any flavor.,carne asada,neg,Carne Asada
+Fiesta_Cafe,78,It was supposed to be a Mexican style taco yet it had no cebolla or cilantro.,Mexican style taco,neg,Mexican Tacos
+Fiesta_Cafe,79,I also ordered a burrito that was all covered with cheese and barley had meat inside.,burrito,neg,Burrito
+Fiesta_Cafe,80,It was just filled with beans and cheese.,,,
+Fiesta_Cafe,81,The only good thing was the salsa which was like a pico de galló salsa.,salsa,pos,Chips & Sauce
+Fiesta_Cafe,82,This place is garbage!,,,
+Fiesta_Cafe,83,Server had us sitting here for 30 mins without getting greeted.,,,
+Fiesta_Cafe,84,I ordered a pop didn’t get it for 30 mins.,pop,neu,other
+Fiesta_Cafe,85,I also ordered a appetizer and didn’t get it till my food came.,,,
+Fiesta_Cafe,86,Everything was not fresh and the fries were burnt and came after my food.,fries,neg,Mexican Fries
+Fiesta_Cafe,87,Our server didn’t check on us at all!,,,
+Fiesta_Cafe,88,I’m giving this restaurant 1 star!,,,
+Fiesta_Cafe,89,Worse experience ever!,,,
+Fiesta_Cafe,90,Worst chicken burrito ever.,chicken burrito,neg,Burrito
+Fiesta_Cafe,91,I ordered chicken burrito receive chicken burrito loaded with cheese and beans and chicken was nonexistent.,chicken burrito,neg,Burrito
+Fiesta_Cafe,92,My son ordered steak burrito same way he didn’t even eat his.,steak burrito,neg,Burrito
+Fiesta_Cafe,93,He only ate half.,,,
+Fiesta_Cafe,94,I said to the manager hey stop skimping on the proteins.,,,
+Fiesta_Cafe,95,I was nice about it.,,,
+Fiesta_Cafe,96,He really didn’t care.,,,
+Fiesta_Cafe,97,I didn’t want any money back.,,,
+Fiesta_Cafe,98,"I ate mine, but it was not worth the trip for sure I do not recommend it.",,,
+Fiesta_Cafe,99,"I recently visited Fiesta Café for the first time with a friend, and unfortunately, the experience was disappointing.",,,
+Fiesta_Cafe,100,"We started with two frozen margaritas, but the strawberry one tasted like it had no alcohol at all.",frozen margaritas,neu,other
+Fiesta_Cafe,100,"We started with two frozen margaritas, but the strawberry one tasted like it had no alcohol at all.",strawberry one,neg,other
+Fiesta_Cafe,101,"To make matters worse, we weren’t given any salsa, even though the server acknowledged it but never brought it out.",salsa,neu,Chips & Sauce
+Fiesta_Cafe,102,"After we declined an appetizer and mentioned we needed a few minutes to decide, the server never returned.",,,
+Fiesta_Cafe,103,"We noticed him checking on another table multiple times, but he completely ignored us.",,,
+Fiesta_Cafe,104,"Eventually, we decided to leave after realizing the service wasn’t meeting even basic expectations.",,,
+Fiesta_Cafe,105,"On our way out, we saw our server sitting down, which only added to our frustration.",,,
+Fiesta_Cafe,106,We were there for at least 30 minutes.,,,
+Fiesta_Cafe,107,One-time visitor.,,,
+Fiesta_Cafe,108,"Rude, slow, and bad.",,,
+Fiesta_Cafe,109,The salsa was basically poorly cut tomatoes.,salsa,neg,Chips & Sauce
+Fiesta_Cafe,110,Poor business practices.,,,
+Fiesta_Cafe,111,My friend raved about the place as a local hot spot with good food and quick service.,,,
+Fiesta_Cafe,112,"The food was pretty bland, but edible, it was very slow service, there's no lunch menu on weekends, the waiter was argumentative and rude.",,,
+Fiesta_Cafe,113,It was all very strange for a place my friend loved.,,,
+Fiesta_Cafe,114,Maybe better on a second trip.,,,
+Fiesta_Cafe,115,I'll never know.,,,
+Fiesta_Cafe,116,My friend and I both went here and did not care for the food at all.,,,
+Fiesta_Cafe,117,It was our first time and the staff messed up both of our orders.,,,
+Fiesta_Cafe,118,"We did not complain, because it was our first time there and didn't mind trying something different, but the burrito is what we both ordered and it wasn't good.",burrito,neg,Burrito
+Fiesta_Cafe,119,My friend did say that the margarita was good though.,margarita,pos,other
+Fiesta_Cafe,120,Very disappointing when I buy $40-$50 of 2 caldos and 5 tacos and it was all trash I can make better I just didn’t have the time but it’s ok keep that and the $7 tip I gave you for this garbage food I have to throw away.,caldos,neg,Caldo de Res
+Fiesta_Cafe,120,Very disappointing when I buy $40-$50 of 2 caldos and 5 tacos and it was all trash I can make better I just didn’t have the time but it’s ok keep that and the $7 tip I gave you for this garbage food I have to throw away.,tacos,neg,tacos
+Fiesta_Cafe,121,KARMA!!!,,,
+Fiesta_Cafe,122,Garbage food.,,,
+Fiesta_Cafe,123,Giving us a bad name.,,,
+Fiesta_Cafe,124,Selling beef stew out of a can is what I was sold.,beef stew,neg,Caldo de Res
+Fiesta_Cafe,125,My dogs normally are curious of what we eat I put it down so they can smell and they ran.,,,
+Fiesta_Cafe,126,Don’t sell it to the wrong person.,,,
+Fiesta_Cafe,127,Taco Bell is way better with just the garbage ground beef on the tacos.,,,
+Fiesta_Cafe,128,"I decided to order from here for the first time yesterday, and it will be my last.",,,
+Fiesta_Cafe,129,I ordered shrimp nachos and got the blandest tasting Mexican dish I've ever had.,shrimp nachos,neg,Buenos Nachos
+Fiesta_Cafe,130,"The tortilla chips were too thin, half soggy, almost stale, and had NO flavor.",,,
+Fiesta_Cafe,131,"Same goes for the beans, cheese, guacamole, and the rest of the toppings when it came to flavor.",,,
+Fiesta_Cafe,132,I'm not exaggerating when I say that it is the blandest Mexican food I've ever had.,,,
+Fiesta_Cafe,133,The shrimp just tasted like it was already pre cooked and came straight from a freezer bag.,,,
+Fiesta_Cafe,134,The only thing that made this dish halfway decent was the green salsa that I had to purchase on the side for extra.,green salsa,pos,other
+Fiesta_Cafe,135,"Even though the salsa had an ok flavor, it was still very watery and not even close to authentic Mexican salsa.",salsa,neg,other
+Fiesta_Cafe,136,"I am from Texas, and I've had similar mediocre food before.",,,
+Fiesta_Cafe,137,Fiesta Cafe most definitely ranks highest on the list of Mexican food establishments that I will never eat at again.,,,
+J6_Kitchen,0,Honestly one of the best food spots in Champaign!,,,
+J6_Kitchen,1,I came here recently and was so impressed.,,,
+J6_Kitchen,2,The staff are super nice and welcoming!,,,
+J6_Kitchen,3,"* Shrimp Kimbap: Literally so good, my absolute favorite!",Shrimp Kimbap,pos,Shrimp Tempura Kimbap
+J6_Kitchen,4,"* Tteokbokki: The rice cakes have the best chewy texture, and they add so many different toppings that it’s actually fun to eat.",Tteokbokki,pos,topokki
+J6_Kitchen,5,* Mandu: Super crispy and cooked just right.,Mandu,pos,dumplings
+J6_Kitchen,6,You can really feel how much care they put into the food.,,,
+J6_Kitchen,7,"Everything tastes clean, fresh, and genuinely good.",,,
+J6_Kitchen,8,Will definitely be coming back often!,,,
+J6_Kitchen,9,"I usually just get the Chajang Myun — which I think has to be one of the best in this town — but this time I also tried the Rose Topokki, Shrimp Tempura Kimbap, and Bulgogi Beef Kimbap for lunch with family.",Chajang Myun,pos,Chajang Myun
+J6_Kitchen,9,"I usually just get the Chajang Myun — which I think has to be one of the best in this town — but this time I also tried the Rose Topokki, Shrimp Tempura Kimbap, and Bulgogi Beef Kimbap for lunch with family.",Rose Topokki,neu,Rosé Topokki
+J6_Kitchen,9,"I usually just get the Chajang Myun — which I think has to be one of the best in this town — but this time I also tried the Rose Topokki, Shrimp Tempura Kimbap, and Bulgogi Beef Kimbap for lunch with family.",Shrimp Tempura Kimbap,neu,Shrimp Tempura Kimbap
+J6_Kitchen,9,"I usually just get the Chajang Myun — which I think has to be one of the best in this town — but this time I also tried the Rose Topokki, Shrimp Tempura Kimbap, and Bulgogi Beef Kimbap for lunch with family.",Bulgogi Beef Kimbap,neu,Bulgogi Beef Kimbap
+J6_Kitchen,10,"I recommend eating the Chajang Myun as soon as possible so the noodles are still al dente, and the sauce and toppings are absolutely delicious.",Chajang Myun,pos,Chajang Myun
+J6_Kitchen,11,"The Rose Topokki had fun texture and flavor with the different toppings (cheese, bacon, sausages, flat glass noodles, etc.) The sausages were especially tender and juicy.",Rose Topokki,pos,Rosé Topokki
+J6_Kitchen,12,"Keeping in mind that I have a very low spice tolerance, it definitely had a bit of spice, but just the right amount I could enjoy without milk.",,,
+J6_Kitchen,13,The Shrimp Tempura Kimbap was also very delicious!,Shrimp Tempura Kimbap,pos,Shrimp Tempura Kimbap
+J6_Kitchen,14,I think it has to be my favorite kimbap at J6 along with the Tuna Mayo.,Tuna Mayo,pos,Tuna Mayo Kimbap
+J6_Kitchen,15,One of the best stops for K-food in Champaign!,,,
+J6_Kitchen,16,Everything we ordered was seriously SO good!,,,
+J6_Kitchen,17,"The rosé tteokbokki was rich, creamy, and packed with flavor, and the shrimp tempura kimbap was crispy, fresh, and delicious.",rosé tteokbokki,pos,Rosé Topokki
+J6_Kitchen,17,"The rosé tteokbokki was rich, creamy, and packed with flavor, and the shrimp tempura kimbap was crispy, fresh, and delicious.",shrimp tempura kimbap,pos,Shrimp Tempura Kimbap
+J6_Kitchen,18,The dumplings were also a must-try.,dumplings,pos,dumplings
+J6_Kitchen,19,"Every bite was satisfying, and we’ll definitely be back to try more!",,,
+J6_Kitchen,20,Such a great find in Champaign!,,,
+J6_Kitchen,21,"The Kimbap was packed with fresh, generous fillings, and the Tteokbokki (spicy Korean rice cakes) tasted just like what I’ve had in Korea.",Kimbap,pos,kimbap
+J6_Kitchen,21,"The Kimbap was packed with fresh, generous fillings, and the Tteokbokki (spicy Korean rice cakes) tasted just like what I’ve had in Korea.",Tteokbokki,pos,topokki
+J6_Kitchen,22,Rose tteokbokki was delicious too!,Rose tteokbokki,pos,Rosé Topokki
+J6_Kitchen,23,"They also have kkwabaegi (Korean twisted doughnuts), Korean ice cream, and drinks, so you can enjoy a full meal and dessert all in one place.",kkwabaegi,neu,Korean Twisted Doughnut
+J6_Kitchen,23,"They also have kkwabaegi (Korean twisted doughnuts), Korean ice cream, and drinks, so you can enjoy a full meal and dessert all in one place.",Korean ice cream,neu,desserts
+J6_Kitchen,23,"They also have kkwabaegi (Korean twisted doughnuts), Korean ice cream, and drinks, so you can enjoy a full meal and dessert all in one place.",drinks,neu,drinks
+J6_Kitchen,24,"Everything was delicious, and the prices were So reasonable compared to other restaurants in the area, especially considering the quality and portion sizes.",,,
+J6_Kitchen,25,Highly recommend J6 Kitchen if you want to try authentic and affordable Korean comfort food!❤️,,,
+J6_Kitchen,26,Everything was delicious!,,,
+J6_Kitchen,27,The new Tonkatsu on the menu was especially amazing.,Tonkatsu,pos,Tonkatsu
+J6_Kitchen,28,It was honestly the best tonkatsu I’ve had since moving to the U.S.,tonkatsu,pos,Tonkatsu
+J6_Kitchen,29,Highly recommend!,,,
+J6_Kitchen,30,I got the original kimbap for 8 bucks.,original kimbap,neu,Original Kimbap
+J6_Kitchen,31,"It’s a pretty nice portion for the price, and filling.",,,
+J6_Kitchen,32,"Food was ready quick, so you can just pop in and out for a bite.",,,
+J6_Kitchen,33,"The interior is not the most comfortable, but it’s good enough for what it is.",,,
+J6_Kitchen,34,"Pretty nice place, may stop by again sometime.",,,
+J6_Kitchen,35,"We tried tteokbokki, gimbap, and dumplings, and everything was absolutely delicious.",tteokbokki,pos,topokki
+J6_Kitchen,35,"We tried tteokbokki, gimbap, and dumplings, and everything was absolutely delicious.",gimbap,pos,kimbap
+J6_Kitchen,35,"We tried tteokbokki, gimbap, and dumplings, and everything was absolutely delicious.",dumplings,pos,dumplings
+J6_Kitchen,36,"The food was clean and well-prepared, and the staff were incredibly friendly.",,,
+J6_Kitchen,37,"The place itself was very clean with a nice, comfortable atmosphere.",,,
+J6_Kitchen,38,"Overall, a great experience — highly recommend!",,,
+J6_Kitchen,39,Great food and staff!,,,
+J6_Kitchen,40,I highly recommen their Kimbob and TTokboki!,Kimbob,pos,kimbap
+J6_Kitchen,40,I highly recommen their Kimbob and TTokboki!,TTokboki,pos,topokki
+J6_Kitchen,41,JMT!,,,
+J6_Kitchen,42,Kimbap is great!,Kimbap,pos,kimbap
+J6_Kitchen,43,Lots of filling and I heard that the other flavors are really good too.,,,
+J6_Kitchen,44,Only thing was that the chicken inside the Kimbap was cold.,Kimbap,neg,kimbap
+J6_Kitchen,45,I was also a little disappointed with the fish cake soup as the fish cake was pretty bland.,fish cake soup,neg,Fish Cake Soup
+J6_Kitchen,46,The broth itself was alright but I wouldn’t buy it again.,,,
+J6_Kitchen,47,Would definitely come back to try the other Kimbap though!,Kimbap,neu,kimbap
+J6_Kitchen,48,"barely any seating, workers were cold and rude, food portion size was terrible for how expensive it is, kimbap tasted bland and boring",kimbap,neg,kimbap
+J6_Kitchen,49,"Got some pork fried dumplings and while they were solid, didn’t really have a lot of meat in them, also got my gf a vegetable bum and she wasn’t the biggest fan.",pork fried dumplings,neu,Fried Pork & Veggie Dumplings
+J6_Kitchen,49,"Got some pork fried dumplings and while they were solid, didn’t really have a lot of meat in them, also got my gf a vegetable bum and she wasn’t the biggest fan.",vegetable bum,neg,Veggie Bun
+J6_Kitchen,50,"The staff though was very friendly and polite and made it a enjoyable experience, overall I’d say worth a try to see if you like it!",,,
+Jurassic_Grill,0,"Decent food, the fries were crunchy but the sandwich could use some kind of mayo and a better bun.",fries,pos,fries
+Jurassic_Grill,0,"Decent food, the fries were crunchy but the sandwich could use some kind of mayo and a better bun.",sandwich,neg,chicken sandwiches
+Jurassic_Grill,1,I’m usually skeptical of cinema-themed restaurants since they often trade on nostalgia to make up for mediocre food.,,,
+Jurassic_Grill,2,But this spot proved me wrong.,,,
+Jurassic_Grill,3,A great reminder not to judge a book by its cover.,,,
+Jurassic_Grill,4,"Hands down, the best burger I’ve had in the Champaign-Urbana area!",burger,pos,burgers
+Jurassic_Grill,5,"The flavor was outstanding, the ingredients were fresh, and everything was cooked perfectly.",,,
+Jurassic_Grill,6,You can tell they take pride in the food they serve.,,,
+Jurassic_Grill,7,Great service and an excellent overall experience.,,,
+Jurassic_Grill,8,"Jurassic Grill has definitely earned my business, and I’ll absolutely be coming back.",,,
+Jurassic_Grill,9,Highly recommend giving them a try if you appreciate a truly great burger!,burger,pos,burgers
+Jurassic_Grill,10,Cajun fries and the T-Rex was great.,Cajun fries,pos,Cajun Fries
+Jurassic_Grill,10,Cajun fries and the T-Rex was great.,T-Rex,pos,burgers
+Jurassic_Grill,11,Chilli cheese fries and the chickensaurus were pretty mediocre.,Chilli cheese fries,neg,Chilli Cheese Fries
+Jurassic_Grill,11,Chilli cheese fries and the chickensaurus were pretty mediocre.,chickensaurus,neg,Chickensaurus
+Jurassic_Grill,12,The service is incredibly slow and the staff is rude.,,,
+Jurassic_Grill,13,Maybe the men behind the counter should try smiling more and greet their customers.,,,
+Jurassic_Grill,14,Maybe say “have a nice day” instead of glaring at people.,,,
+Jurassic_Grill,15,I ordered the T-Rex Cheeseburger and Cajun Fries.,T-Rex Cheeseburger,neu,T.Rex Cheeseburger
+Jurassic_Grill,15,I ordered the T-Rex Cheeseburger and Cajun Fries.,Cajun Fries,neu,Cajun Fries
+Jurassic_Grill,16,"A little on the greasy side burger patty wise, but it was absolutely delish, their burgers are packed with flavor.",burger patty,pos,burgers
+Jurassic_Grill,16,"A little on the greasy side burger patty wise, but it was absolutely delish, their burgers are packed with flavor.",burgers,pos,burgers
+Jurassic_Grill,17,"🤤 I love the Jurassic movies, and it was sweet finding this restaurant on our trek from Indiana back to Texas.",,,
+Jurassic_Grill,18,I love this place!,,,
+Jurassic_Grill,19,Double patty T.Rex Cheeseburger is the best.,Double patty T.Rex Cheeseburger,pos,T.Rex Cheeseburger
+Jurassic_Grill,20,"The staff are super nice and friendly, they recognized me when I came for the second time.",,,
+Jurassic_Grill,21,Yummy and cheap burger.,burger,pos,burgers
+Jurassic_Grill,22,Super worth it.,,,
+Jurassic_Grill,23,Drove here from Indiana just to come here.,,,
+Jurassic_Grill,24,The town is awful to get through and parking was difficult but I'd do it all over again.,,,
+Jurassic_Grill,25,The best chili cheese dogs ever.,chili cheese dogs,pos,Chilli Cheese Hot Dog
+Jurassic_Grill,26,Wish there was more dinosaurs inside since I brought my grandchild.,,,
+Jurassic_Grill,27,This place is awesome.,,,
+Jurassic_Grill,28,I'll drive over again!!,,,
+Jurassic_Grill,29,Really disappointing.,,,
+Jurassic_Grill,30,The kids nuggets were dry and burnt.,kids nuggets,neg,Kids Dino Nuggets Combo
+Jurassic_Grill,31,It's just Tyson Dino Nuggets that were quite poor.,Tyson Dino Nuggets,neg,Kids Dino Nuggets Combo
+Jurassic_Grill,32,It was very hot inside.,,,
+Jurassic_Grill,33,Made a detour for what seemed kid friendly and it was very disappointing.,,,
+Jurassic_Grill,34,I'm very surprised at the number of positive reviews.,,,
+Jurassic_Grill,35,"SOLID late night burger joint, always had consistently good food both takeout and delivery past midnight.",,,
+Jurassic_Grill,36,Delivery drivers are always very polite.,,,
+Jurassic_Grill,37,The cajun fries are delicious.,cajun fries,pos,Cajun Fries
+Jurassic_Grill,38,Highly recommend!,,,
+Jurassic_Grill,39,Me and my bf went just yesterday and it was a cute little restaurant.,,,
+Jurassic_Grill,40,I personally love Dino’s and thought it would be fun to visit.,,,
+Jurassic_Grill,41,"We both got the Trex bacon cheeseburger and it was DELICIOUS, I wasn’t a fan of the fries personally.",Trex bacon cheeseburger,pos,T.Rex Bacon Cheeseburger
+Jurassic_Grill,41,"We both got the Trex bacon cheeseburger and it was DELICIOUS, I wasn’t a fan of the fries personally.",fries,neg,fries
+Jurassic_Grill,42,I also ordered an horchata and it was so good.,horchata,pos,Horchata
+Jurassic_Grill,43,"Definitely come here if you want a quick burger, didn’t take long at all for them to cook.",burger,neu,burgers
+Jurassic_Grill,44,Will for sure be back!,,,
+Jurassic_Grill,45,Cheap and awesome burgers.,burgers,pos,burgers
+Jurassic_Grill,46,The bread is heated up and stays a little bit crispy outside.,,,
+Jurassic_Grill,47,Free toppings are good balanced with the meat.,,,
+Jurassic_Grill,48,It’s also a good place to crave for late night food after drinking.,,,
+Jurassic_Grill,49,"I got two empanadas, the spicy chicken and spinach & feta.",empanadas,neu,empanadas
+Jurassic_Grill,49,"I got two empanadas, the spicy chicken and spinach & feta.",spicy chicken,neu,Spicy Chicken Empanada
+Jurassic_Grill,49,"I got two empanadas, the spicy chicken and spinach & feta.",spinach & feta,neu,Spinach and Feta Empanada
+Jurassic_Grill,50,"Came with two sauces, a spiced mayo and hot sauce.",,,
+Jurassic_Grill,51,The hot sauce was a bit spicy with nice a good zing and the mayo was refreshing.,,,
+Jurassic_Grill,52,"Would recommend the spinach and feta, was cheesy but not oily.",spinach and feta,pos,Spinach and Feta Empanada
+Jurassic_Grill,53,The chicken came in nice chunks which made it good texturally.,chicken,pos,Spicy Chicken Empanada
+Jurassic_Grill,54,"My Girlfriend found this staple in her burger when I ordered her some food yesterday evening, and almost broke her teeth and swallowed it.",burger,neg,burgers
+Jurassic_Grill,55,It was a decent burger but we both found it ridiculous to find a staple inside the meat.,burger,neg,burgers
+Jurassic_Grill,56,Highly disappointed and hope that nobody finds this in their burger.,burger,neg,burgers
+Jurassic_Grill,57,I went in because the place was packed and figured the food had to be good.,,,
+Jurassic_Grill,58,It wasn’t.,,,
+Jurassic_Grill,59,"The customer service was bad right from the start, but we ordered anyway.",,,
+Jurassic_Grill,60,"The burger was okay, but the horchata was basically flavored water.",burger,neu,burgers
+Jurassic_Grill,60,"The burger was okay, but the horchata was basically flavored water.",horchata,neg,Horchata
+Jurassic_Grill,61,The cheesecake empanadas were genuinely awful.,cheesecake empanadas,neg,Cheesecake Empanada
+Jurassic_Grill,62,"Both of us had the same reaction, they tasted like a hardware store.",,,
+Jurassic_Grill,63,I went to the counter to tell them how bad they were and asked for a refund.,,,
+Jurassic_Grill,64,"The worker just said, “You already bought it, sorry,” and walked off.",,,
+Jurassic_Grill,65,"If you’re thinking about trying this place because it’s busy, don’t.",,,
+Jurassic_Grill,66,"The food is hit or miss at best, the desserts were nasty, and the customer service was rude.",desserts,neg,Cheesecake Empanada
+Jurassic_Grill,67,We won’t be back.,,,
+Jurassic_Grill,68,Great Burgers in the heart of Green St.,Burgers,pos,burgers
+Jurassic_Grill,69,Though fries were not that good.,fries,neg,fries
+Jurassic_Grill,70,T rex burger and Cajun fries were good.,T rex burger,pos,T.Rex Burger
+Jurassic_Grill,70,T rex burger and Cajun fries were good.,Cajun fries,pos,Cajun Fries
+Jurassic_Grill,71,Comparable to Five Guys with all free toppings.,,,
+Jurassic_Grill,72,Very good.,,,
+Jurassic_Grill,73,The best place for a late night snack.,,,
+Jurassic_Grill,74,Their cheesy fries and Trex double cheeseburger are the most fulfilling combination one can have to quench their after-midnight food cravings.,cheesy fries,pos,Cheese Fries
+Jurassic_Grill,74,Their cheesy fries and Trex double cheeseburger are the most fulfilling combination one can have to quench their after-midnight food cravings.,Trex double cheeseburger,pos,T.Rex Cheeseburger
+Kajiken_Champaign,0,Pretty decent ramen.,ramen,neu,ramen
+Kajiken_Champaign,1,Not the best but very decent.,,,
+Kajiken_Champaign,2,The environment is clean and comfortable.,,,
+Kajiken_Champaign,3,Good space between each table.,,,
+Kajiken_Champaign,4,The staff is welcoming and attentive.,,,
+Kajiken_Champaign,5,The ingredients in the salad is very fresh.,salad,pos,House Green Salad
+Kajiken_Champaign,6,The shoi ramen is pretty decent with good flavorful broth.,shoi ramen,pos,ramen
+Kajiken_Champaign,7,Noodle texture can be firmer.,,,
+Kajiken_Champaign,8,Tsukemen is OK.,Tsukemen,neu,other
+Kajiken_Champaign,9,"The ingredients are good, and good portion of protein.",,,
+Kajiken_Champaign,10,However the traditional Tsukemen should have sauce in the side instead of pour over.,Tsukemen,neg,other
+Kajiken_Champaign,11,"The noodle is also not the right type, kind of way too soft.",,,
+Kajiken_Champaign,12,"Other than that, the dish itself is not bad.",,,
+Kajiken_Champaign,13,The dish actually feels like a hybrid between Japanese Tsukemen and Chinese cold noodle dish.,,,
+Kajiken_Champaign,14,"In general, it's a good Asian noodle restaurant.",,,
+Kajiken_Champaign,15,Loved the miso noodles with cooked pork!,miso noodles with cooked pork,pos,Niku Miso
+Kajiken_Champaign,16,The sauce and the poached egg made the noodles super creamy and flavorful.,,,
+Kajiken_Champaign,17,The service was also nice.,,,
+Kajiken_Champaign,18,Great atmosphere for dining!,,,
+Kajiken_Champaign,19,The ramen noodles are good as well.,ramen noodles,pos,ramen
+Kajiken_Champaign,20,Highly recommend the spicy tonkotsu ramen!,spicy tonkotsu ramen,pos,Spicy Tonkotsu Ramen
+Kajiken_Champaign,21,Best ramen in town since there aren’t many good options in this town anyways,ramen,pos,ramen
+Kajiken_Champaign,22,I tried the Teriyaki Tori and thoroughly enjoyed it!,Teriyaki Tori,pos,Teriyaki Tori
+Kajiken_Champaign,23,The menu was straightforward and easy to read.,,,
+Kajiken_Champaign,24,This restaurant blew away my expectations.,,,
+Kajiken_Champaign,25,"Not only was the food delicious, but the service was great too.",,,
+Kajiken_Champaign,26,"It would have been nice to have a vegetarian option with the broth options, but they did have one for soba.",soba,neu,Vegan Aburasoba
+Kajiken_Champaign,27,The atmosphere was also great and the lighting in there is really nice.,,,
+Kajiken_Champaign,28,Will be back again soon!,,,
+Kajiken_Champaign,29,A very nice ramen place.,,,
+Kajiken_Champaign,30,They have quite a variety of dishes to choose from.,,,
+Kajiken_Champaign,31,Their appetizers are also good.,appetizers,pos,appetizers
+Kajiken_Champaign,32,I ordered deep fried oysters.,deep fried oysters,neu,Kaki Fry
+Kajiken_Champaign,33,It was delicious!!,,,
+Kajiken_Champaign,34,Their Tonkotsu ramen is very flavorful.,Tonkotsu ramen,pos,Tonkotsu Ramen
+Kajiken_Champaign,35,The staff here are very friendly and helpful.,,,
+Kajiken_Champaign,36,The atmosphere is very nice.,,,
+Kajiken_Champaign,37,This is a good ramen place!!!,,,
+Kajiken_Champaign,38,"A famous Japanese chain specializes in brothless ramen, originated from Nagoya.",brothless ramen,neu,aburasoba
+Kajiken_Champaign,39,"Chewy abura soba, a dry noodle coated and tossed in popular sauces (midi, tonkatsu, sukiyaki).",abura soba,pos,aburasoba
+Kajiken_Champaign,39,"Chewy abura soba, a dry noodle coated and tossed in popular sauces (midi, tonkatsu, sukiyaki).",midi,neu,other
+Kajiken_Champaign,39,"Chewy abura soba, a dry noodle coated and tossed in popular sauces (midi, tonkatsu, sukiyaki).",tonkatsu,neu,other
+Kajiken_Champaign,39,"Chewy abura soba, a dry noodle coated and tossed in popular sauces (midi, tonkatsu, sukiyaki).",sukiyaki,neu,Sukiyaki
+Kajiken_Champaign,40,Customers can add toppings at a fee (recommend its poached egg to make the noodle creamier).,poached egg,pos,Poached Egg
+Kajiken_Champaign,41,There is a vegan option and few broth options for those who crave for broth.,,,
+Kajiken_Champaign,42,Pricing averages $14.50 per bowl.,,,
+Kajiken_Champaign,43,Well worth it!,,,
+Kajiken_Champaign,44,"Dessert (matcha latte, ice-cream) available on the 2nd floor.",Dessert,neu,desserts
+Kajiken_Champaign,44,"Dessert (matcha latte, ice-cream) available on the 2nd floor.",matcha latte,neu,other
+Kajiken_Champaign,44,"Dessert (matcha latte, ice-cream) available on the 2nd floor.",ice-cream,neu,other
+Kajiken_Champaign,45,I really like Japanese curry so I was excited to try the chicken curry noodles here.,chicken curry noodles,neu,Chicken Curry
+Kajiken_Champaign,46,It was really tasty and has an authentic Japanese curry flavor albeit a bit salty.,,,
+Kajiken_Champaign,47,There is a lot of curry sauce to cover the noodles and the chicken is lightly crispy which pairs well with the curry sauce.,chicken,pos,Chicken Curry
+Kajiken_Champaign,48,The food was prepared quickly and hot.,,,
+Kajiken_Champaign,49,"The portion size was good enough for me, however others may find it to be on the smaller side.",,,
+Kajiken_Champaign,50,Edit: Don’t order takeout from here.,,,
+Kajiken_Champaign,51,The noodles were a giant clump stuck together on the bottom and there was very little sauce,,,
+Kajiken_Champaign,52,"At first it looked good, I got the sukiyaki.",sukiyaki,neu,Sukiyaki
+Kajiken_Champaign,53,"Then I looked down and it was around 8 tablespoons of pure oil, and I told the waitress about it that it’s not edible with this much oil, she responded.",,,
+Kajiken_Champaign,54,“You don’t like oil”?,,,
+Kajiken_Champaign,55,they forgot my sauce 💔💔💔🥹🥹 i ate sauceless noodles that night,sauceless noodles,neu,aburasoba
+Kajiken_Champaign,56,Pretty good dry ramen.,dry ramen,pos,aburasoba
+Kajiken_Champaign,57,"Flavourful, but needed some chili oil, garlic, and pepper added which they thankfully have on the side!",,,
+Kajiken_Champaign,58,"The pork tasted good, maybe a bit salty at points.",,,
+Kajiken_Champaign,59,The kaarage was a bit sour which was off putting but the sauces were good and it had the perfect crunch.,kaarage,neu,Karaage
+Kajiken_Champaign,60,I'll come back to try the ramen to see if opinions change.,ramen,neu,ramen
+Ko_Fusion,0,Good variety of food downtown that has good service and good variety of food.,,,
+Ko_Fusion,1,"While here we tried the dumplings, miso soup, and I got the Flaming Phoenix sushi that lemon zest really popped.",dumplings,neu,dumplings
+Ko_Fusion,1,"While here we tried the dumplings, miso soup, and I got the Flaming Phoenix sushi that lemon zest really popped.",miso soup,neu,Miso Soup
+Ko_Fusion,1,"While here we tried the dumplings, miso soup, and I got the Flaming Phoenix sushi that lemon zest really popped.",Flaming Phoenix,pos,Flaming Phoenix
+Ko_Fusion,2,"While the piece was on the higher side, the food was filling and flavorful.",,,
+Ko_Fusion,3,Parking can be a tad difficult if they are busy and left to meter parking on the street otherwise.,,,
+Ko_Fusion,4,Would come back!,,,
+Ko_Fusion,5,Well this is a place I’ll have to visit again.,,,
+Ko_Fusion,6,Stopped in to check it out for a beverage and appetizer before a work dinner.,,,
+Ko_Fusion,7,Really fun and upscale vibe with plenty of seating options including a number of seats at a beautiful bar and a few private rooms.,,,
+Ko_Fusion,8,Friendly and informed staff help make food and beverage selections.,,,
+Ko_Fusion,9,Delicious sushi rolls and really excited to come back and try more.,sushi rolls,pos,rolls
+Ko_Fusion,10,Definitely on the pricier side but I think worth it for the quality of food and atmosphere.,,,
+Ko_Fusion,11,It’s a beautiful place very friendly and accommodating staff.,,,
+Ko_Fusion,12,"We ordered Edamame, crispy tofu for starters and the sauce with crispy tofu was super yumm.",Edamame,neu,Edamame
+Ko_Fusion,12,"We ordered Edamame, crispy tofu for starters and the sauce with crispy tofu was super yumm.",crispy tofu,neu,Crispy Tofu
+Ko_Fusion,12,"We ordered Edamame, crispy tofu for starters and the sauce with crispy tofu was super yumm.",crispy tofu,pos,Crispy Tofu
+Ko_Fusion,13,"In Rolls we ordered tiger, solomon and Yashiti they are super yumm we love the food and the hospitality of the people who work here .",tiger,pos,Tiger Roll
+Ko_Fusion,13,"In Rolls we ordered tiger, solomon and Yashiti they are super yumm we love the food and the hospitality of the people who work here .",solomon,pos,Solomon
+Ko_Fusion,13,"In Rolls we ordered tiger, solomon and Yashiti they are super yumm we love the food and the hospitality of the people who work here .",Yashiti,pos,other
+Ko_Fusion,14,We went on a double date here and really enjoyed our food!,,,
+Ko_Fusion,15,"We had miso soup, the cheese curds for an appetizer, and shared 5 sushi rolls.",miso soup,neu,Miso Soup
+Ko_Fusion,15,"We had miso soup, the cheese curds for an appetizer, and shared 5 sushi rolls.",cheese curds,neu,Tempura Fried Cheese Curds
+Ko_Fusion,15,"We had miso soup, the cheese curds for an appetizer, and shared 5 sushi rolls.",sushi rolls,neu,rolls
+Ko_Fusion,16,It was a great amount of food for 4 people.,,,
+Ko_Fusion,17,Definitely will be back!,,,
+Ko_Fusion,18,The service and food is absolutely impeccable.,,,
+Ko_Fusion,19,"Started with the wings--crunchy, flavorful, and still moist.",wings,pos,Sweet & Spicy Korean Chicken Wings
+Ko_Fusion,20,"We also tried the sesame garlic spinach kimchi starter, which was light on the stomach but incredibly flavorful.",sesame garlic spinach kimchi starter,pos,starters
+Ko_Fusion,21,"For the main dish, I ordered Jjamppong.",Jjamppong,neu,entrees
+Ko_Fusion,22,"I will think about this dish for years to come and, as someone who is from out of town, I will definitely be prioritizing a trip to Champagne for Ko Fusion in the future.",,,
+Ko_Fusion,23,Freaking awesome.,,,
+Ko_Fusion,24,And our server was incredible!,,,
+Ko_Fusion,25,We really enjoyed our dinner here with family.,,,
+Ko_Fusion,26,The food was excellent and served promptly and was presented beautifully.,,,
+Ko_Fusion,27,"I especially enjoyed the Fusion Maki roll, which was fried with a panko crust.",Fusion Maki roll,pos,Fusion Maki
+Ko_Fusion,28,It was unique and delicious!,,,
+Ko_Fusion,29,"Also, their fried vegetable dumplings were probably the best tasting dumplings that I have ever had anywhere.",fried vegetable dumplings,pos,Vegetable Dumplings
+Ko_Fusion,30,"They have a large indoor dining room, covered outdoor seating, and a full bar.",,,
+Ko_Fusion,31,"Prices are moderate, but well worth it for the amazing food!",,,
+Ko_Fusion,32,I would definitely recommend reservations (especially on weekends) because this restaurant is very popular and gets very busy sometimes.,,,
+Ko_Fusion,33,There is street parking available and a few nearby parking lots.,,,
+Ko_Fusion,34,"Also, in this area of downtown there are plenty of bars to visit, and they have live street music in the Summer to enjoy.",,,
+Ko_Fusion,35,We will definitely return here sometime and will recommend it to others.,,,
+Ko_Fusion,36,This place was absolutely amazing.,,,
+Ko_Fusion,37,Chicago roll was top tier and one of the best rolls I’ve ever had!,Chicago roll,pos,Chicago
+Ko_Fusion,38,The atmosphere is awesome and very cozy.,,,
+Ko_Fusion,39,Prices are a little on the high side but was worth it in the end game.,,,
+Ko_Fusion,40,I went for sushi here twice.,sushi,neu,sushi
+Ko_Fusion,41,The staff are very friendly and atmosphere is beautiful.,,,
+Ko_Fusion,42,"The sushi, however is average.",sushi,neu,sushi
+Ko_Fusion,43,"The presentations are very nice, but the rolls weren’t super favorable and didn’t ‘wow’ me.",rolls,neg,rolls
+Ko_Fusion,44,We tried 6 rolls and the Chicago roll was the only one that was notable — and it was good!,rolls,neu,rolls
+Ko_Fusion,44,We tried 6 rolls and the Chicago roll was the only one that was notable — and it was good!,Chicago roll,pos,Chicago
+Ko_Fusion,45,"If you do go here, I do recommend trying that one.",,,
+Ko_Fusion,46,This evening my dad and I came to this restaurant for a fancy night out for UIUC dads weekend.,,,
+Ko_Fusion,47,We were met by our server Kevin who was inviting and attentive.,,,
+Ko_Fusion,48,He did a great job explaining the menu and providing us with some great recommendations.,,,
+Ko_Fusion,49,We had a mixture of hot and cold dishes.,,,
+Ko_Fusion,50,The Korean BBQ wings were so good I did not have a chance to photograph them before they were gone.,Korean BBQ wings,pos,Sweet & Spicy Korean Chicken Wings
+Ko_Fusion,51,The sushi is up to par with any great metropolitan area.,sushi,pos,sushi
+Ko_Fusion,52,There is a good combination of comfort food and something spicy and exotic for everyone.,,,
+Ko_Fusion,53,My dad can attest to the fact that the wines were hand picked and well suited for the cuisine.,wines,pos,other
+Ko_Fusion,54,"Lastly, the menu is broad but no too big, and is focused on freshness and quality.",,,
+Ko_Fusion,55,"Even the desserts were surprisingly fresh and light, a perfect ending to a perfect meal (pistachio sponge cake and mascarpone cheesecake).",desserts,pos,other
+Ko_Fusion,55,"Even the desserts were surprisingly fresh and light, a perfect ending to a perfect meal (pistachio sponge cake and mascarpone cheesecake).",pistachio sponge cake,pos,other
+Ko_Fusion,55,"Even the desserts were surprisingly fresh and light, a perfect ending to a perfect meal (pistachio sponge cake and mascarpone cheesecake).",mascarpone cheesecake,pos,other
+Ko_Fusion,56,Highly recommend!,,,
+Ko_Fusion,57,Very good food!,,,
+Ko_Fusion,58,Highly recommend the cheese curds as appetizer.,cheese curds,pos,Tempura Fried Cheese Curds
+Ko_Fusion,59,The red dragon and Chicago rolls are also amazing.,red dragon,pos,Red Dragon
+Ko_Fusion,59,The red dragon and Chicago rolls are also amazing.,Chicago rolls,pos,Chicago
+Ko_Fusion,60,I ordered a take-out beef stir-fry and it had two pieces of pressed cardboard or wood in it and when I returned and showed it to the owner she said it was impossible implying I was lying.,beef stir-fry,neg,Stir Fry
+Ko_Fusion,61,She offered $20.,,,
+Ko_Fusion,62,I wish I had not given it to her and should have given it to the heath department.,,,
+Ko_Fusion,63,It should be zero stars for customer service.,,,
+Ko_Fusion,64,The best words to describe this place are overpriced and underwhelming.,,,
+Ko_Fusion,65,Some of the group got the sushi which they said was better but the other dishes we had were simply sub par or worse.,sushi,pos,sushi
+Ko_Fusion,66,Seafood bowl was extremely fishy and tasted like they were using a cheap bag of seafood medley.,Seafood bowl,neg,Japanese Seafood Noodle Bowl
+Ko_Fusion,67,The beef dish was tough and tasted like it was a really cheap cut of beef which is fine for a fast food spot but at $40 a dish you expect a higher quality and quantity then the small and not very tasty portion given.,beef dish,neg,entrees
+Ko_Fusion,68,Staff were rude and pushy for us to order even though we were not there late.,,,
+Ko_Fusion,69,Even after this we had dishes come out at random times with one coming almost 90 minutes after we ordered.,,,
+Ko_Fusion,70,I get its central Illinois so not expecting 5 stars here but when a bill for a family of three is going to be $150+ I at least expect something better then what you would expect at the local Asian buffet.,,,
+Ko_Fusion,71,This used to be one of my favorite restaurants in Champaign.,,,
+Ko_Fusion,72,Recently I had a bad experience.,,,
+Ko_Fusion,73,I had to wait for about 25 minutes before the waitress came over to offer drinks and take our orders.,,,
+Ko_Fusion,74,"The restaurant wasn't crowded, only 4 tables were taken inside and few more outside.",,,
+Ko_Fusion,75,We thought the other waiters were ignoring us so we called one over but it was just that they were not assigned to our table.,,,
+Ko_Fusion,76,Actually the waitress that seated us was our assigned waitress so she knew we were there!,,,
+Ko_Fusion,77,We were starving when she finally took our orders.,,,
+Ko_Fusion,78,We were so excited to go back to one of our favorite spots in town.,,,
+Ko_Fusion,79,It's going to take us a while to even consider going back.,,,
+Ko_Fusion,80,We left a tip anyways.,,,
+Ko_Fusion,81,The shrimp was undercooked,shrimp,neg,other
+Ko_Fusion,82,The chirashi was disappointingly small in size and tasteless in flavor.,chirashi,neg,Chirashi
+Ko_Fusion,83,"The chef did not even include hamachi in the $29 entree, but used inexpensive butter fish.",,,
+Ko_Fusion,84,Dumplings are really good.,Dumplings,pos,dumplings
+Ko_Fusion,85,But if you want sushi this is not the place to go.,sushi,neg,sushi
+Ko_Fusion,86,Over priced for the quality of food.,,,
+Ko_Fusion,87,"Low quality Sashimi comes with a lot fascia, 4 piece costco dumplings sold for more than $10.",Sashimi,neg,sashimi
+Ko_Fusion,87,"Low quality Sashimi comes with a lot fascia, 4 piece costco dumplings sold for more than $10.",dumplings,neg,dumplings
+Ko_Fusion,88,Workspace-like environment.,,,
+Ko_Fusion,89,"Worth 2 stars, but I gave 1 star because two more random shrimp items (~$15ea) showed on my bill, terrible mistake (I was there like 3 pm, no other customers around and I was never served for those 2 dishes)",shrimp items,neu,other
+Naya_Indian_Cuisine,0,Food is good.,,,
+Naya_Indian_Cuisine,1,Noise level on a busy Friday night was unbearable(seriously very loud),,,
+Naya_Indian_Cuisine,2,Hopefully they will improve their waitlist process.,,,
+Naya_Indian_Cuisine,3,They would say 2 minutes and then we had to wait more than 25 mins to get a table.,,,
+Naya_Indian_Cuisine,4,A few families left getting tired of waiting.,,,
+Naya_Indian_Cuisine,5,There is no dedicated front desk person also the customers and the online pickup all had to wait in the same line.,,,
+Naya_Indian_Cuisine,6,The Chai was not enough so make sure you say it if you prefer hot.,Chai,neg,Masala Chai Tea
+Naya_Indian_Cuisine,7,"foods a little pricey, but you get a huge portion of rice and quite a lot of curry.",rice,pos,sides
+Naya_Indian_Cuisine,7,"foods a little pricey, but you get a huge portion of rice and quite a lot of curry.",curry,pos,other
+Naya_Indian_Cuisine,8,"my korma was very tasty, well seasoned with a nice portion of meat.",korma,pos,other
+Naya_Indian_Cuisine,9,naan is extra but you get a nice chunk of it for one order.,naan,pos,Plain Naan
+Naya_Indian_Cuisine,10,"the actual restaurant is cozy, with a more modern interior design.",,,
+Naya_Indian_Cuisine,11,service was good too.,,,
+Naya_Indian_Cuisine,12,would come again for a nice occasion.,,,
+Naya_Indian_Cuisine,13,I just ordered butter chicken for carry out and it was the most exquisitely divine meal that I’ve ever had the pleasure of eating.,butter chicken,pos,Butter Chicken
+Naya_Indian_Cuisine,14,I wish all food could taste as perfect as this butter chicken.,butter chicken,pos,Butter Chicken
+Naya_Indian_Cuisine,15,I reached a level of euphoria I didn’t know was humanly possible after consuming this immaculate chicken.,chicken,pos,Butter Chicken
+Naya_Indian_Cuisine,16,Thank you Naya.,,,
+Naya_Indian_Cuisine,17,5/12/2026 review:,,,
+Naya_Indian_Cuisine,18,Down grading my previous revision ew from 3 star to two star:,,,
+Naya_Indian_Cuisine,19,Issues:,,,
+Naya_Indian_Cuisine,20,Plates are not cleaned properly!!,,,
+Naya_Indian_Cuisine,21,Water glasses has lot of uncleaned marks,,,
+Naya_Indian_Cuisine,22,Food not really tasty and rice is really heard!,rice,neg,sides
+Naya_Indian_Cuisine,23,I felt curries not very fresh!,curries,neg,other
+Naya_Indian_Cuisine,24,It’s like all are prepared before!,,,
+Naya_Indian_Cuisine,25,I do not recommend this place!,,,
+Naya_Indian_Cuisine,26,This would be my last visit,,,
+Naya_Indian_Cuisine,27,9/28 my 2nd Visit with my family and tried vegetarian food.,,,
+Naya_Indian_Cuisine,28,Samosa - it’s good and no special in it.,Samosa,neu,Veg Samosa
+Naya_Indian_Cuisine,29,Aloo Tikki Chat- This really good and very decent quality.,Aloo Tikki Chat,pos,Aloo Tikki Chaat
+Naya_Indian_Cuisine,30,Dhal Thadka with spice level 4- this is really good and I would love to order this anytime,Dhal Thadka,pos,Daal Tadka
+Naya_Indian_Cuisine,31,Jeerarice: Very fresh n hot,Jeerarice,pos,Jeera Rice
+Naya_Indian_Cuisine,32,Palak Panner with medium spice- Just below average n You can try with spicy,Palak Panner,neg,Palak Paneer
+Naya_Indian_Cuisine,33,Garlic Naan- Fresh n hot n tasty.,Garlic Naan,pos,Garlic Naan
+Naya_Indian_Cuisine,34,Finally I am updating my rating from 1 star to 3 Star,,,
+Naya_Indian_Cuisine,35,————,,,
+Naya_Indian_Cuisine,36,If you’re South Indian then Never order any biryanis or chili chicken.,biryanis,neg,biryani
+Naya_Indian_Cuisine,36,If you’re South Indian then Never order any biryanis or chili chicken.,chili chicken,neg,Chili Chicken
+Naya_Indian_Cuisine,37,Still if your dare to try then go with spicy 3 or 4.,,,
+Naya_Indian_Cuisine,38,More than that you feel chilli powder taste.,,,
+Naya_Indian_Cuisine,39,My chilli chicken spoiled it seems prepared few days before n warmed and served.(good part is I paid full amount and manager/owner refunded the chicken dish amount ),chilli chicken,neg,Chili Chicken
+Naya_Indian_Cuisine,40,One of my friend said it always safe to order any curry related items only.,curry related items,pos,other
+Naya_Indian_Cuisine,41,"I ordered through uber eats, there was buy 1 get 1 offer for garlic nun, but i got only 1 and when i called the restaurant they said they know of no such offers, so basically i am lying.",garlic nun,neu,Garlic Naan
+Naya_Indian_Cuisine,42,"Also i ordered butter chicken, the chicken tasted old.",butter chicken,neg,Butter Chicken
+Naya_Indian_Cuisine,43,"Beautiful, modern atmosphere with incredibly friendly and welcoming staff!",,,
+Naya_Indian_Cuisine,44,"The chicken tikka was delicious and full of flavor, and the garlic naan was the perfect complement.",chicken tikka,pos,Chicken Tikka
+Naya_Indian_Cuisine,44,"The chicken tikka was delicious and full of flavor, and the garlic naan was the perfect complement.",garlic naan,pos,Garlic Naan
+Naya_Indian_Cuisine,45,Such a great pairing!,,,
+Naya_Indian_Cuisine,46,Really enjoyed the food and overall experience.,,,
+Naya_Indian_Cuisine,47,Definitely looking forward to coming back again!,,,
+Naya_Indian_Cuisine,48,The owner is super friendly and the food is authentic and delicious!,,,
+Naya_Indian_Cuisine,49,They joined the 2026 Champaign Vegan Chef Challenge with this Soya Masala and other options.,Soya Masala,neu,other
+Naya_Indian_Cuisine,50,"They're one of the only Indian restaurants I've seen with a vegan meat option like that, which is greatly appreciated!",vegan meat option,pos,other
+Naya_Indian_Cuisine,51,"This dish was very flavorful and fairly spicy at mild, so keep that mind mind.",,,
+Naya_Indian_Cuisine,52,Just let the owner know you're ordering vegan and she'll take care of you!,,,
+Naya_Indian_Cuisine,53,It's nice having authentic Indian cuisine near UIUC.,,,
+Naya_Indian_Cuisine,54,"I've eaten the food here twice now, one in person and once for takeout and both times have been severely disappointing.",,,
+Naya_Indian_Cuisine,55,"I wish this place was good because the vibes are great inside, but the food is just bad to mediocre.",,,
+Naya_Indian_Cuisine,56,"I ordered the butter chicken, mild, both times and the naan.",butter chicken,neu,Butter Chicken
+Naya_Indian_Cuisine,56,"I ordered the butter chicken, mild, both times and the naan.",naan,neu,Plain Naan
+Naya_Indian_Cuisine,57,The chicken had a weird consistency to it and seemed like they left the skin one because there were really chewy pieces.,chicken,neg,Butter Chicken
+Naya_Indian_Cuisine,58,"On top of that, it honestly tastes like a Midwestern white person cooked it.",,,
+Naya_Indian_Cuisine,59,OVERALL REVIEW 7/10,,,
+Naya_Indian_Cuisine,60,The atmosphere is open and inviting.,,,
+Naya_Indian_Cuisine,61,"The location is in Campus Town, so there is a lot of foot traffic outside.",,,
+Naya_Indian_Cuisine,62,"The establishment is presentable; the tables, glasses, and silverware were clean.",,,
+Naya_Indian_Cuisine,63,"The Chicken Sheekh Kebab was on point, the spices were excellent and tasteful.",Chicken Sheekh Kebab,pos,Chicken Seekh Kabab
+Naya_Indian_Cuisine,64,The Aloo Tiki Chaat was very good and moist.,Aloo Tiki Chaat,pos,Aloo Tikki Chaat
+Naya_Indian_Cuisine,65,The Chicken Korma was a little on the warm side a well as the Butter Chicken.,Chicken Korma,neg,Chicken Korma
+Naya_Indian_Cuisine,65,The Chicken Korma was a little on the warm side a well as the Butter Chicken.,Butter Chicken,neg,Butter Chicken
+Naya_Indian_Cuisine,66,Both main dishes were a little in the spicy side for being mild.,,,
+Naya_Indian_Cuisine,67,"We ordered the stuffed Veggie Paratha, Cheese Paratha, and one Roti.",stuffed Veggie Paratha,neu,other
+Naya_Indian_Cuisine,67,"We ordered the stuffed Veggie Paratha, Cheese Paratha, and one Roti.",Cheese Paratha,neu,other
+Naya_Indian_Cuisine,67,"We ordered the stuffed Veggie Paratha, Cheese Paratha, and one Roti.",Roti,neu,Tandoori Roti
+Naya_Indian_Cuisine,68,"Unfortunately, these breads came out after our main dishes came out.",breads,neu,breads
+Naya_Indian_Cuisine,69,"We ended up waiting to eat until our bread came out, as using the bread as its intended purpose; to eat with.",,,
+Naya_Indian_Cuisine,70,Our meal was 108.00 for 3 individuals.,,,
+Naya_Indian_Cuisine,71,I would like to add this is not a watered down Indian restaurant; this is authentic Indian dining.,,,
+Naya_Indian_Cuisine,72,"As always, I have posted pictures for your review.",,,
+Naya_Indian_Cuisine,73,The food is absolutely delicious!!!,,,
+Naya_Indian_Cuisine,74,I love the chicken and samosa chickpea starters!,chicken,pos,appetizers
+Naya_Indian_Cuisine,74,I love the chicken and samosa chickpea starters!,samosa chickpea,pos,Samosa Chaat
+Naya_Indian_Cuisine,75,Both dishes are so flavorful!,,,
+Naya_Indian_Cuisine,76,I love the charcoal burn outside of chicken and meat very moist inside.,chicken,pos,appetizers
+Naya_Indian_Cuisine,77,I could stop eating after one bite of the samosa chickpea.,samosa chickpea,pos,Samosa Chaat
+Naya_Indian_Cuisine,78,The seasons and flavors just goes so well together!,,,
+Naya_Indian_Cuisine,79,The lamb curry could be slow cook with the curry a little more.,lamb curry,neg,Lamb Curry
+Naya_Indian_Cuisine,80,The ambience is really good and the staff were really cordial.,,,
+Naya_Indian_Cuisine,81,Check on us several times if we needed anything.,,,
+Naya_Indian_Cuisine,82,But food was kinda disappointing.,,,
+Naya_Indian_Cuisine,83,We had hydrabadi chicken biriyani and alu tikka.,hydrabadi chicken biriyani,neu,Chicken Biryani
+Naya_Indian_Cuisine,83,We had hydrabadi chicken biriyani and alu tikka.,alu tikka,neu,Aloo Tikki
+Naya_Indian_Cuisine,84,"The biriyani was dry, spices didn’t mix well, and the chicken pieces were insufficient and small.",biriyani,neg,Chicken Biryani
+Naya_Indian_Cuisine,85,Tikka wasnt that tasty either.,Tikka,neg,Aloo Tikki
+Naya_Indian_Cuisine,86,"The place has a nice bar, though we didn’t get drinks, could take nice pictures there",,,
+Naya_Indian_Cuisine,87,"Beautiful place, nice ambiance and very friendly staff.",,,
+Naya_Indian_Cuisine,88,although their garlic naans are very yummy their veg curries need more flavor.,garlic naans,pos,Garlic Naan
+Naya_Indian_Cuisine,88,although their garlic naans are very yummy their veg curries need more flavor.,veg curries,neg,vegetarian entrees
+Naya_Indian_Cuisine,89,My daughters and husband tried their chicken tikka masala and they liked it.,chicken tikka masala,pos,Chicken Tikka Masala
+Naya_Indian_Cuisine,90,For me we ordered palak paneer and paneer butter masala but both were not as flavorful,palak paneer,neg,Palak Paneer
+Naya_Indian_Cuisine,90,For me we ordered palak paneer and paneer butter masala but both were not as flavorful,paneer butter masala,neg,other
+Naya_Indian_Cuisine,91,I went there with my family to have brunch.,,,
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",daal tadka,neu,Daal Tadka
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",jain paneer korma,neu,other
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",butter chicken,neu,Butter Chicken
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",mild chicken biryani,neu,Chicken Biryani
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",paneer naan,pos,Paneer Naan
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",garlic naan,neu,Garlic Naan
+Naya_Indian_Cuisine,92,"order jain food daal tadka , jain paneer korma, butter chicken , mild chicken biryani with fresh in house made paneer naan and garlic naan with mango lassi.",mango lassi,neu,Mango Lassi
+Naya_Indian_Cuisine,93,yummy go support local business.,,,
+Sticky_Rice,0,I really do love Thai food so I was very disappointed by this restaurant.,,,
+Sticky_Rice,1,For the price you really have to expect better.,,,
+Sticky_Rice,2,"The crab rangoons barely had any filling, the shrimp was overcooked, and the pad woon sen had a ton of onions and barely any other veggies.",crab rangoons,neg,Crab Rangoon
+Sticky_Rice,2,"The crab rangoons barely had any filling, the shrimp was overcooked, and the pad woon sen had a ton of onions and barely any other veggies.",shrimp,neg,other
+Sticky_Rice,2,"The crab rangoons barely had any filling, the shrimp was overcooked, and the pad woon sen had a ton of onions and barely any other veggies.",pad woon sen,neg,Pad Woon Sen
+Sticky_Rice,3,It tasted like they used really old oil as it had a weird aftertaste and smell.,,,
+Sticky_Rice,4,The place didn’t seem very comfy or clean and there was a weird odor.,,,
+Sticky_Rice,5,"I don’t recommend this place at all, not even for quick takeout.",,,
+Sticky_Rice,6,MAGGOTS in the food!,,,
+Sticky_Rice,7,There was nothing yummy about the dish TOM YUM KAI being served with maggots in it.,TOM YUM KAI,neg,Tom Yum Kai
+Sticky_Rice,8,"The servers were very nice, they apologized and covered the meal, even offered a replacement but I will never eat here ever again.",,,
+Sticky_Rice,9,"My stomach hurts and I’m quite traumatized actually because with maggots in in your food, they most likely served me rotten old chicken.",chicken,neg,Tom Yum Kai
+Sticky_Rice,10,Great waitress...,,,
+Sticky_Rice,11,Food was bland...,,,
+Sticky_Rice,12,"My co-worker had sweet sour chicken, well that didn't sit well in his stomach if you know what I mean, was not a fun night for him.",sweet sour chicken,neg,Sweet & Sour Chicken
+Sticky_Rice,13,"Tom yum soup was very bland flavor, had much better...",Tom yum soup,neg,soups
+Sticky_Rice,14,Ice tea didn't taste good at all what my co-worker said.,Ice tea,neg,drinks
+Sticky_Rice,15,Sticky rice mango and ice cream was not bad.,Sticky rice mango,neu,Mango Sticky Rice
+Sticky_Rice,16,"By the way they charge you an admin fee, when asked, told it was credit card transaction fee.",,,
+Sticky_Rice,17,"When driving by Champaign, my wife and I love to stop at local places in the area.",,,
+Sticky_Rice,18,We saw that this place had great reviews so we drove out of the way to check it out.,,,
+Sticky_Rice,19,"The inside set up of the restaurant was not my favorite, probably was a converted bar.",,,
+Sticky_Rice,20,I’d recommend removing the bar to make it feel more restaurant like.,,,
+Sticky_Rice,21,"For food… We ordered the starter called: Chicken Satay - it was extremely dry, chewy and nothing like it is in Thailand.",Chicken Satay,neg,Chicken Satay
+Sticky_Rice,22,In Thailand you will find charred spots from a grill - this was clear deep fried.,,,
+Sticky_Rice,23,It was not good at all.,,,
+Sticky_Rice,24,"For entrees, my wife got the Pod See Ew it was pretty good or “decent” as she described.",Pod See Ew,neu,Pad Se-ew
+Sticky_Rice,25,Which was nice as we were worried it would be like the Chicken Satay.,Chicken Satay,neg,Chicken Satay
+Sticky_Rice,26,I ordered the Pod Thai with double beef.,Pod Thai,neu,Pad Thai
+Sticky_Rice,27,"Just like the Chicken Satay, the whole dish tasted dry and I could hardly eat the meat.",Chicken Satay,neg,Chicken Satay
+Sticky_Rice,28,"The noodle weren’t terrible, you could definitely taste some similarities to the native dish… but for the cost, it was far (very far) from being worth what we paid for it.",,,
+Sticky_Rice,29,"One redeeming factor was the portion, however, due to the taste, I could hardly eat a normal portioning.",,,
+Sticky_Rice,30,It was really disappointing.,,,
+Sticky_Rice,31,"I am not sure if it was the kitchen staff on Sunday or what, but we were thoroughly disappointed.",,,
+Sticky_Rice,32,Especially since we drive out of the way to come to places like this.,,,
+Sticky_Rice,33,"This was not a good experience at all and for paying over $60, we hoped for at least average Thailand food but what we got was mostly dry and terrible food.",,,
+Sticky_Rice,34,"I apologize if this seems overly harsh, but I feel it is accurate.",,,
+Sticky_Rice,35,We don’t review a lot but we really want others to be warned - or at least steer clear of the Sunday kitchen crew.,,,
+Sticky_Rice,36,"Been going here for years, since the Covid era, as a matter of fact.",,,
+Sticky_Rice,37,My wife and I include it as a champaign area favorite.,,,
+Sticky_Rice,38,I'm always about the tom yum yet she samples around a bit to try and find her thing (since her original favorite is no longer an option.,tom yum,pos,soups
+Sticky_Rice,39,"Ouch!) And had pad lard nar with her favorite, the thai iced tea.",pad lard nar,neu,Pad Lard Nar
+Sticky_Rice,39,"Ouch!) And had pad lard nar with her favorite, the thai iced tea.",thai iced tea,pos,Thai Iced Tea
+Sticky_Rice,40,We both always love the place and the food is great.,,,
+Sticky_Rice,41,I usually order hot but went medium this time and I think it was made hot (a tough one to get just right admittedly).,,,
+Sticky_Rice,42,Otherwise fantastic and not even really a complaint.,,,
+Sticky_Rice,43,We go once or twice a year and never leave disappointed.,,,
+Sticky_Rice,44,This is not a typical or an average Asian restaurant.,,,
+Sticky_Rice,45,"First of all, it’s Lao and Thai, which is an interesting combination of adjacent cuisines.",,,
+Sticky_Rice,46,"The service is friendly and efficient, portion sizes are great, and everything comes out very quickly, so be ready to eat!",,,
+Sticky_Rice,47,We really liked our meal here.,,,
+Sticky_Rice,48,"The flavor really popped, unlike many other Asian restaurants.",,,
+Sticky_Rice,49,We can’t describe what it was.,,,
+Sticky_Rice,50,"Perhaps it was a little more soy sauce or something, but the recipes even for something as simple as fried rice were incredibly tasty.",fried rice,pos,fried rice
+Sticky_Rice,51,You may want to order one spice level lower than usual because even hot here was plenty spicy for me and I usually order things Thai spicy.,,,
+Sticky_Rice,52,For the very adventurous you have the option of Lao spicy.,,,
+Sticky_Rice,53,(I passed.),,,
+Sticky_Rice,54,Excellent experience and we wouldn’t hesitate coming back here again.,,,
+Sticky_Rice,55,Amazing service and food.,,,
+Sticky_Rice,56,I’m surprised this establishment doesn’t have 5 star rating.,,,
+Sticky_Rice,57,"Savory, delicious, and variety of choices on menu.",,,
+Sticky_Rice,58,Price range is reasonable for portions provided.,,,
+Sticky_Rice,59,"I ordered crab Rangoon, tom kha Kai.",crab Rangoon,neu,Crab Rangoon
+Sticky_Rice,59,"I ordered crab Rangoon, tom kha Kai.",tom kha Kai,neu,Tom Kha Kai
+Sticky_Rice,60,"Rangoon had more of cream cheese then crab but overall amazing flavoring, especially the sweet tangy sauce provided with it.",Rangoon,pos,Crab Rangoon
+Sticky_Rice,61,Tom kha Kai was soup and side of jasmine rice.,Tom kha Kai,neu,Tom Kha Kai
+Sticky_Rice,61,Tom kha Kai was soup and side of jasmine rice.,jasmine rice,neu,Jasmine Rice
+Sticky_Rice,62,"Soup was chicken broth with chicken, onions, mushrooms, cilantro etc.",Soup,neu,Tom Kha Kai
+Sticky_Rice,63,it was slight kick to it but i prefer spicy so it was just right amount.,,,
+Sticky_Rice,64,If you need soup that will clean out your senses or warm you up during the cold months then that soup is worth the try.,,,
+Sticky_Rice,65,Drink i got was ice Thai milk tea (no boba) it was just right sweetness without overpowering.,ice Thai milk tea,pos,Thai Iced Tea
+Sticky_Rice,66,Some places will add simple syrup or agave and it can kill the drink but there it’s not bitter or too sweet.,,,
+Sticky_Rice,67,I will be returning as regular.,,,
+Sticky_Rice,68,"Server was sweet, polite and professional.",,,
+Sticky_Rice,69,Overall 10/10,,,
+Sticky_Rice,70,They accept only cash or card no tap pay,,,
+Sticky_Rice,71,"No room temperature water, no Pad Thai without fish sauce(bummer for vegetarians).",Pad Thai,neu,Pad Thai
+Sticky_Rice,72,Yellow curry without protein means it’s just onion and potato in it which was still tasty,Yellow curry,pos,Yellow Curry
+Sticky_Rice,73,"Do not get coconut juice, it’s sugar water with a little coconut flavor and cut pieces of coconut.",coconut juice,neg,Coconut Juice
+Sticky_Rice,74,The mango sticky rice was good.,mango sticky rice,pos,Mango Sticky Rice
+Sticky_Rice,75,They say all veggies are locally grown in their own farm.,,,
+Sticky_Rice,76,"I ordered the pad kee mow and my partner got the yellow curry, both with chicken.",pad kee mow,neu,Pad Kee Mao
+Sticky_Rice,76,"I ordered the pad kee mow and my partner got the yellow curry, both with chicken.",yellow curry,neu,Yellow Curry
+Sticky_Rice,77,"Every time I go to a thai place, I always order the pad kee mow in hopes that I will find one as delicious as the one from my hometown.",pad kee mow,neu,Pad Kee Mao
+Sticky_Rice,78,"Finally, found it!",,,
+Sticky_Rice,79,Their pad kee mow is terrific!,pad kee mow,pos,Pad Kee Mao
+Sticky_Rice,80,"But after trying my partner's dish, I couldn't get enough of either!",,,
+Sticky_Rice,81,"The yellow curry is the perfect comfort food, if I could eat it everyday, I would.",yellow curry,pos,Yellow Curry
+Sticky_Rice,82,"Highly, HIGHLY recommend!",,,
+Sticky_Rice,83,Sticky Rice is always one of my favorite places to visit.,,,
+Sticky_Rice,84,We've never had anything we didn't love.,,,
+Sticky_Rice,85,"No matter what we get, we never leave without the mango sticky rice.",mango sticky rice,pos,Mango Sticky Rice
+Sticky_Rice,86,"The rice is warm and sweet, the mango is always fresh, and it's topped with a homemade coconut ice cream.",,,
+The_Bread_Company,0,I really like this place for a quick lunch but it can also be a nice date in the evening!,,,
+The_Bread_Company,1,Their cold sandwiches are equally good as their hot ones.,cold sandwiches,pos,cold sandwiches
+The_Bread_Company,1,Their cold sandwiches are equally good as their hot ones.,hot ones,pos,grilled sandwiches
+The_Bread_Company,2,"Their pizza at night is the best, I specially recommend the prosciutto one.",pizza,pos,pizza
+The_Bread_Company,2,"Their pizza at night is the best, I specially recommend the prosciutto one.",prosciutto one,pos,Prosciutto Pizza
+The_Bread_Company,3,"Their gelato is also pretty good for a cold sweet treat, not too overly sweet imo.",gelato,pos,Gelato & Pastries
+The_Bread_Company,4,One of places on campus to eat for sure.,,,
+The_Bread_Company,5,"While driving through Illinois and the university part of Urbana , I stopped in for a lunch at the Bread Company .",,,
+The_Bread_Company,6,"Arrived earlier to beat any lunch crowd and the vibe was quiet , welcoming and relaxed.",,,
+The_Bread_Company,7,A fire was lit in the fireplace in the corner and it was very inviting .,,,
+The_Bread_Company,8,Menu is a combination of cold and grilled sandwiches with a variety of different flavors.,,,
+The_Bread_Company,9,I chose a grilled Turkey sandwich with generous turkey and melted Gruyère cheese on a grilled bread with pesto.,grilled Turkey sandwich,pos,Grilled Turkey Sandwich
+The_Bread_Company,10,Delicious !,,,
+The_Bread_Company,11,The star of the sandwich however is the bread .,sandwich,pos,Grilled Turkey Sandwich
+The_Bread_Company,12,Well made with a good crunch and not too dense .,,,
+The_Bread_Company,13,Perfect for a good sandwich .,,,
+The_Bread_Company,14,There are a variety breads offered and displayed in baskets .,breads,neu,bread
+The_Bread_Company,15,The staff was friendly and welcoming .,,,
+The_Bread_Company,16,Parking was a bit tricky due to the college town but we were able to grab a good spot close to the restaurant.,,,
+The_Bread_Company,17,Perfect place to have a very delicious sandwich while enjoying a cozy atmosphere.,sandwich,pos,other
+The_Bread_Company,18,Wish we had a place closer to where I live.,,,
+The_Bread_Company,19,Such an amazing restaurant on campus!,,,
+The_Bread_Company,20,The staff is amazing and so considerate of allergies considering their pesto contains walnuts.,,,
+The_Bread_Company,21,They welcome everyone so enthusiastically every time!,,,
+The_Bread_Company,22,My personal favorite is the veggie grilled sandwich.,veggie grilled sandwich,pos,Grilled Veggie Sandwich
+The_Bread_Company,23,The bread is always perfectly toasted and the raspberry aioli pairs perfectly.,,,
+The_Bread_Company,24,Highly recommend as a date spot!,,,
+The_Bread_Company,25,"Stopped here on our road trip from Dallas and glad we did, French onion soup was delicious-happy to support a privately owned family business.",French onion soup,pos,Baked French Onion Soup
+The_Bread_Company,26,"A friend brought me for my first time, and it was awesome.",,,
+The_Bread_Company,27,The onion soup was delish.,onion soup,pos,House Onion Soup
+The_Bread_Company,28,The Philly sandwich was quite tasty.,Philly sandwich,pos,Grilled Cheesesteak Sandwich
+The_Bread_Company,29,Staff were friendly and helpful.,,,
+The_Bread_Company,30,It’s a place I’d like to return to.,,,
+The_Bread_Company,31,I’d like to try more things on the menu.,,,
+The_Bread_Company,32,Loved the food.,,,
+The_Bread_Company,33,Amazing flavor.,,,
+The_Bread_Company,34,French onion soup is true French onion soup.,French onion soup,pos,Baked French Onion Soup
+The_Bread_Company,35,Roast beef Sandwich was amazing.,Roast beef Sandwich,pos,other
+The_Bread_Company,36,The Mac and cheese was enough for 2.,Mac and cheese,pos,other
+The_Bread_Company,37,Genuinely one of the worst experiences I've ever had at a restaurant.,,,
+The_Bread_Company,38,"They don't tell you the price, come to find out I'm paying 17.50 for a plate of pasta and 17.50 for a pizza no bigger than a frozen pizza you could get for $3 at Walmart.",pasta,neg,pasta
+The_Bread_Company,38,"They don't tell you the price, come to find out I'm paying 17.50 for a plate of pasta and 17.50 for a pizza no bigger than a frozen pizza you could get for $3 at Walmart.",pizza,neg,pizza
+The_Bread_Company,39,"The pasta was excellent (not worth 17.50), but the pizza was the GREASIEST pizza I've ever seen.",pasta,pos,pasta
+The_Bread_Company,39,"The pasta was excellent (not worth 17.50), but the pizza was the GREASIEST pizza I've ever seen.",pizza,neg,pizza
+The_Bread_Company,40,Zoom in on the photo attached to this review and you will see PUDDLES of grease.,,,
+The_Bread_Company,41,"I've never once asked for a refund before, but the pizza was so greasy I didn't even want to touch it for fear of exploding my heart.",pizza,neg,pizza
+The_Bread_Company,42,"When I asked them for a refund politely, they told me that's how it's supposed to look.",,,
+The_Bread_Company,43,"Well, it looks awful and unsafe to eat.",,,
+The_Bread_Company,44,"I wanted to leave the untouched pizza there, but my girlfriend didn't want to waste the food so we boxed it up and took it home.",pizza,neu,pizza
+The_Bread_Company,45,Even the cats don't want it.,,,
+The_Bread_Company,46,And I paid 17.50 for that!,,,
+The_Bread_Company,47,"To top it off, they play doomer indie Tik Tok music to make you more depressed while you eat overpriced slop.",,,
+The_Bread_Company,48,This is a HIDDEN GEM.,,,
+The_Bread_Company,49,It seriously is.,,,
+The_Bread_Company,50,The building its in may seem unassuming.,,,
+The_Bread_Company,51,But don’t let that scare you away!,,,
+The_Bread_Company,52,This has byfar the BEST sandwiches in all of the Champaign-Urbana area!,sandwiches,pos,other
+The_Bread_Company,53,And the best part of it is that it’s WALKING DISTANCE from the campus (it’s 2 blocks from the main quad).,,,
+The_Bread_Company,54,I highly recommend the #19 - the Chicken sandwich (it’s a warm sandwich).,Chicken sandwich,pos,Grilled Chicken Sandwich
+The_Bread_Company,55,The bread and aoili hugging the chicken is absolutely delicious and mouthwatering.,chicken,pos,Grilled Chicken Sandwich
+The_Bread_Company,56,"It also fills you up, despite it not being that big of a sandwich.",,,
+The_Bread_Company,57,"Service has been immaculate everytime, as is the atmosphere inside and out (there is outdoor seating in the spring and summer).",,,
+The_Bread_Company,58,Great place.,,,
+The_Bread_Company,59,Has many vegetarian options.,,,
+The_Bread_Company,60,The veggie sandwich is super tasty.,veggie sandwich,pos,Grilled Veggie Sandwich
+The_Bread_Company,61,The strawberry salad was just the refreshing thing to eat on a hot day.,strawberry salad,pos,Strawberry Salad
+The_Bread_Company,62,They also have different soup options everyday.,soup,neu,soups
+The_Bread_Company,63,Good food.,,,
+The_Bread_Company,64,AMAZING streak bruschetta!,streak bruschetta,pos,Steak Stilton Bruschetta
+The_Bread_Company,65,Juicy and well cooked.,,,
+The_Bread_Company,66,"Ambience is decent, I liked the low-key music playing.",,,
+The_Bread_Company,67,Only thing I didn't like was that the plates and seasoning looked kinda old.,,,
+The_Bread_Company,68,You had to pick seasonings up yourself from one single counter.,,,
+The_Bread_Company,69,"If it's crowded, it'd not be well managed.",,,
+The_Bread_Company,70,Delicious food and cool atmosphere.,,,
+The_Bread_Company,71,Workers were friendly.,,,
+The_Bread_Company,72,Lunch is for the sandwiches and dinner for the pizzas and pastas.,sandwiches,neu,other
+The_Bread_Company,72,Lunch is for the sandwiches and dinner for the pizzas and pastas.,pizzas,neu,pizza
+The_Bread_Company,72,Lunch is for the sandwiches and dinner for the pizzas and pastas.,pastas,neu,pasta
+The_Bread_Company,73,Would highly recommend going at any time!,,,
+The_Bread_Company,74,The second this sandwich hit my table it was so aromatic.,,,
+The_Bread_Company,75,I was amazed by how good it was!,,,
+The_Bread_Company,76,Best spot on campus for lunch hands down.,,,
+The_Bread_Company,77,I appreciate all the vegetarian options too!,,,
+The_Bread_Company,78,Service was also super friendly and quick despite the lunchtime rush.,,,
+The_Bread_Company,79,Place that is known for its Fondue and Deserts - The Bread Company!,Fondue,pos,Fondue Vite
+The_Bread_Company,79,Place that is known for its Fondue and Deserts - The Bread Company!,Deserts,pos,desserts
+The_Bread_Company,80,"We ordered the Classic Cheese Fondue - the dish contains White Wine as mentioned on the menu, but later got to know that it is cooked in White Wine as the taste of fondue was initially dominated by wine but it got better with time and more heat.",Classic Cheese Fondue,neu,Fondue Vite
+The_Bread_Company,81,It was served with fresh bread and potatoes which on their own tasted great.,,,
+The_Bread_Company,82,Overall enjoyed the Fondue experience.,Fondue,pos,Fondue Vite
+The_Bread_Company,83,We also ordered the Capri Salad and Spinach Pesto Pasta - both the dishes tasted decent and the portions served were less for the price.,Capri Salad,neg,other
+The_Bread_Company,83,We also ordered the Capri Salad and Spinach Pesto Pasta - both the dishes tasted decent and the portions served were less for the price.,Spinach Pesto Pasta,neg,other
+The_Bread_Company,84,"Otherwise, the ambience of this place is really welcoming and romantic, overlooking a less busy street of Urbana.",,,
+The_Bread_Company,85,Looking forward to visit next time especially to try their entrees and desserts.,desserts,neu,desserts

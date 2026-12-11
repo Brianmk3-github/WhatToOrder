@@ -1,0 +1,45 @@
+item,description,category
+T.Rex Burger,double patty,burgers
+T.Rex Cheeseburger,double patty,burgers
+T.Rex Bacon Burger,double patty,burgers
+T.Rex Bacon Cheeseburger,double patty,burgers
+Brontosaurus,"two quarter pound beef patties, cheese, bacon, black forest ham and a fried egg",burgers
+Compy Burger,single patty,burgers
+Compy Cheeseburger,single patty,burgers
+Compy Bacon Burger,single patty,burgers
+Compy Bacon Cheeseburger,single patty,burgers
+Herbivorous Burger,vegetarian,burgers
+Herbivorous Cheeseburger,vegetarian,burgers
+Chickensaurus,,chicken sandwiches
+Chicken Cheese Saurus,,chicken sandwiches
+Chicken Bacon Saurus,,chicken sandwiches
+Bronto Chicken Saurus,,chicken sandwiches
+Dino Nuggets Combo,"10 nuggets, french fries and soda",nuggets
+Kids Dino Nuggets Combo,"kids menu, 6 nuggets and apple juice",nuggets
+Regular Fries,,fries
+Cajun Fries,,fries
+Cheese Fries,,fries
+Bacon Ranch Fries,,fries
+Chilli Fries,,fries
+Chilli Cheese Fries,,fries
+Bacon Cheese Fries,,fries
+Classic Hot Dog,"choose 4 toppings: ketchup, mustard, mayo, grilled onions, grilled mushrooms, tomato, pickles",hot dogs
+Chicago Style Hot Dog,,hot dogs
+Bacon Ranch Hot Dog,,hot dogs
+Chilli Cheese Hot Dog,,hot dogs
+Horchata,,drinks
+Iced Tea,,drinks
+Apple Juice,,drinks
+Coke of Mexico,,drinks
+Jarritos,,drinks
+Fountain Soda,,drinks
+Beef Empanada,,empanadas
+Chicken Empanada,,empanadas
+Ham and Cheese Empanada,,empanadas
+Spinach and Feta Empanada,,empanadas
+BBQ Pork Empanada,,empanadas
+BBQ Chicken Empanada,,empanadas
+Spicy Beef Empanada,,empanadas
+Spicy Chicken Empanada,,empanadas
+Bombay Hot Empanada,,empanadas
+Cheesecake Empanada,,empanadas
